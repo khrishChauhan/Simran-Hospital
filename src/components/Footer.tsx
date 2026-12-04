@@ -1,0 +1,425 @@
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
+import {
+  Award,
+  Facebook,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  Phone,
+  ShieldCheck,
+  X,
+  Youtube,
+} from 'lucide-react';
+import { SimranLogo } from './SimranLogo';
+import { SMOOTH_EASE } from './MotionPrimitives';
+
+export const Footer: React.FC = () => {
+  const [pricingModal, setPricingModal] = useState<'implant' | 'stent' | null>(null);
+  const [legalModal, setLegalModal] = useState<'privacy' | 'biomedical' | 'sitemap' | null>(null);
+
+  return (
+    <footer className="bg-white border-t border-black/6">
+      {/* Slim Signature Cyan Contact Strip */}
+      <div className="footer-cyan-strip text-white py-4">
+        <div className="max-w-[1240px] mx-auto px-4 flex flex-wrap items-center justify-center gap-5 md:gap-10 text-xs sm:text-sm font-semibold">
+          <a
+            href="tel:+919800000000"
+            className="inline-flex items-center gap-2 hover:underline underline-offset-4"
+          >
+            <Phone className="w-4 h-4 opacity-90" />
+            <span>24x7 Helpline: +91 98000 00000</span>
+          </a>
+          <span className="hidden md:inline text-white/40">|</span>
+          <a
+            href="mailto:info@simranhospital.com"
+            className="inline-flex items-center gap-2 hover:underline underline-offset-4"
+          >
+            <Mail className="w-4 h-4 opacity-90" />
+            <span>info@simranhospital.com</span>
+          </a>
+          <span className="hidden md:inline text-white/40">|</span>
+          <Link
+            to="/contact-us#location"
+            className="inline-flex items-center gap-2 hover:underline underline-offset-4"
+          >
+            <MapPin className="w-4 h-4 opacity-90" />
+            <span>Hospital Location</span>
+          </Link>
+        </div>
+      </div>
+
+      {/* 4-Column White Directory */}
+      <div className="max-w-[1240px] mx-auto px-4 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        {/* Col 1: Simran Hospital */}
+        <div>
+          <div className="mb-4">
+            <SimranLogo compact />
+          </div>
+          <p className="text-xs text-[#666666] leading-relaxed mb-5">
+            350-bed multi-specialty tertiary care hospital committed to ethical clinical excellence and compassionate healing.
+          </p>
+
+          <div className="flex flex-col gap-2">
+            <button
+              type="button"
+              onClick={() => setPricingModal('implant')}
+              className="px-4 py-2 rounded-full border border-[#00aecd]/50 text-[#00aecd] text-[11px] font-bold uppercase tracking-wide hover:bg-[#00aecd] hover:text-white transition-colors"
+            >
+              Our Implant Pricing
+            </button>
+            <button
+              type="button"
+              onClick={() => setPricingModal('stent')}
+              className="px-4 py-2 rounded-full border border-[#f1624b]/50 text-[#f1624b] text-[11px] font-bold uppercase tracking-wide hover:bg-[#f1624b] hover:text-white transition-colors"
+            >
+              Cardiac Stent Pricing
+            </button>
+          </div>
+
+          <div className="mt-6 flex items-center gap-2">
+            {[
+              { icon: Facebook, label: 'Facebook' },
+              { icon: Instagram, label: 'Instagram' },
+              { icon: Linkedin, label: 'LinkedIn' },
+              { icon: Youtube, label: 'YouTube' },
+            ].map(({ icon: Icon, label }) => (
+              <a
+                key={label}
+                href="#stay-connected"
+                onClick={(e) => e.preventDefault()}
+                aria-label={`Simran Hospital on ${label}`}
+                className="w-8 h-8 rounded-full bg-[#f1f1f1] text-[#373435] hover:bg-[#00aecd] hover:text-white flex items-center justify-center transition-colors"
+              >
+                <Icon className="w-3.5 h-3.5" />
+              </a>
+            ))}
+          </div>
+        </div>
+
+        {/* Col 2: Centres */}
+        <div>
+          <h3 className="text-xs font-bold uppercase tracking-widest text-[#373435] mb-4">
+            Centres
+          </h3>
+          <ul className="space-y-2.5 text-sm text-[#666666]">
+            {[
+              { label: 'Simran Advanced Heart Centre', slug: 'simran-advanced-heart-centre' },
+              { label: 'Bone & Joints', slug: 'simran-centre-for-bone-and-joints' },
+              { label: 'Neurosurgery', slug: 'simran-centre-for-neurosurgery' },
+              { label: 'Critical Care (ICU)', slug: 'simran-centre-for-critical-care' },
+              { label: 'Gastroenterology', slug: 'simran-centre-for-gastroenterology' },
+              { label: 'Renal Disease & Urology', slug: 'simran-centre-for-renal-disease-and-urology' },
+              { label: 'Gynaecology & Obstetric', slug: 'gynaecology-and-obstetric' },
+              { label: 'Emergency & Trauma', slug: 'emergency-and-trauma-centre' },
+            ].map((item) => (
+              <li key={item.slug}>
+                <Link
+                  to={`/centres-of-excellence/${item.slug}`}
+                  className="hover:text-[#00aecd] hover:underline underline-offset-4 transition-colors"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Col 3: Patient Care */}
+        <div>
+          <h3 className="text-xs font-bold uppercase tracking-widest text-[#373435] mb-4">
+            Patient Care
+          </h3>
+          <ul className="space-y-2.5 text-sm text-[#666666]">
+            <li>
+              <Link to="/book-an-appointment" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+                Book an Appointment
+              </Link>
+            </li>
+            <li>
+              <Link to="/find-a-doctor" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+                Find a Specialist Doctor
+              </Link>
+            </li>
+            <li>
+              <Link to="/health-lab-packages" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+                Health &amp; Lab Packages
+              </Link>
+            </li>
+            <li>
+              <Link to="/overview" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+                About Simran Hospital
+              </Link>
+            </li>
+            <li>
+              <Link to="/news-and-media" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+                News, Blogs &amp; Testimonials
+              </Link>
+            </li>
+            <li>
+              <Link to="/paramedics" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+                Paramedics &amp; Academics
+              </Link>
+            </li>
+            <li>
+              <Link to="/careers" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+                Careers
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Col 4: Contact & Accreditation */}
+        <div>
+          <h3 className="text-xs font-bold uppercase tracking-widest text-[#373435] mb-4">
+            Contact &amp; Accreditation
+          </h3>
+          <div className="space-y-3 text-sm text-[#666666]">
+            <p className="flex items-start gap-2.5">
+              <MapPin className="w-4 h-4 text-[#00aecd] shrink-0 mt-1" />
+              <span>
+                <strong className="text-[#373435]">Simran Hospital</strong>
+                <br />
+                Plot 14, Healthcare Sector Avenue,
+                <br />
+                Simran City — 110001
+              </span>
+            </p>
+            <p className="flex items-center gap-2.5">
+              <Phone className="w-4 h-4 text-[#f1624b] shrink-0" />
+              <a href="tel:+919800000000" className="hover:text-[#00aecd] font-semibold">
+                +91 98000 00000
+              </a>
+            </p>
+            <p className="flex items-center gap-2.5">
+              <Mail className="w-4 h-4 text-[#00aecd] shrink-0" />
+              <a href="mailto:info@simranhospital.com" className="hover:text-[#00aecd]">
+                info@simranhospital.com
+              </a>
+            </p>
+          </div>
+
+          <div className="mt-5 p-4 rounded-2xl bg-[#f1f1f1]/70 border border-black/6 flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-[#00aecd] text-white flex items-center justify-center shrink-0">
+              <Award className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs font-bold text-[#373435] flex items-center gap-1">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#00aecd]" />
+                Quality &amp; Safety
+              </p>
+              <p className="text-[11px] text-[#666666]">
+                NABH-Aligned Clinical &amp; Infection Control
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Legal Bar */}
+      <div className="bg-[#373435] text-white/80 py-4 text-xs">
+        <div className="max-w-[1240px] mx-auto px-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+          <span>2026 &copy; Simran Hospital</span>
+          <span className="text-white/30">|</span>
+          <button
+            type="button"
+            onClick={() => setLegalModal('privacy')}
+            className="hover:text-[#31bcd6] transition-colors"
+          >
+            Privacy Policy
+          </button>
+          <span className="text-white/30">|</span>
+          <button
+            type="button"
+            onClick={() => setLegalModal('biomedical')}
+            className="hover:text-[#31bcd6] transition-colors"
+          >
+            Bio Medical Waste Management
+          </button>
+          <span className="text-white/30">|</span>
+          <button
+            type="button"
+            onClick={() => setLegalModal('sitemap')}
+            className="hover:text-[#31bcd6] transition-colors"
+          >
+            Sitemap
+          </button>
+        </div>
+      </div>
+
+      {/* Pricing Modal */}
+      <AnimatePresence>
+        {pricingModal && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4"
+            onClick={() => setPricingModal(null)}
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.96, y: 10 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.96 }}
+              transition={{ duration: 0.2, ease: SMOOTH_EASE }}
+              onClick={(e) => e.stopPropagation()}
+              className="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden"
+            >
+              <div className="bg-[#00aecd] text-white px-5 py-4 flex items-center justify-between">
+                <h4 className="font-bold text-sm sm:text-base">
+                  {pricingModal === 'implant'
+                    ? 'Orthopaedic Implant Pricing'
+                    : 'Cardiac Stent Ceiling Pricing'}
+                </h4>
+                <button
+                  type="button"
+                  onClick={() => setPricingModal(null)}
+                  className="p-1 rounded-full hover:bg-white/20"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+              <div className="p-6 text-sm text-[#333333] space-y-4">
+                <p className="text-xs text-[#666666]">
+                  Standardized, transparent ceiling rates published in compliance with regulatory pricing guidelines.
+                </p>
+                {pricingModal === 'implant' ? (
+                  <table className="w-full text-xs border border-black/8 rounded-xl overflow-hidden">
+                    <thead className="bg-[#f1f1f1] text-[#373435]">
+                      <tr>
+                        <th className="p-3 text-left">Implant Category</th>
+                        <th className="p-3 text-right">Indicative Price</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-t border-black/6">
+                        <td className="p-3">Cobalt-Chromium Primary Knee Implant</td>
+                        <td className="p-3 text-right font-bold">₹54,720</td>
+                      </tr>
+                      <tr className="border-t border-black/6">
+                        <td className="p-3">Titanium Alloy Knee System</td>
+                        <td className="p-3 text-right font-bold">₹68,500</td>
+                      </tr>
+                      <tr className="border-t border-black/6">
+                        <td className="p-3">Uncemented Modular Hip Prosthesis</td>
+                        <td className="p-3 text-right font-bold">₹74,200</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                ) : (
+                  <table className="w-full text-xs border border-black/8 rounded-xl overflow-hidden">
+                    <thead className="bg-[#f1f1f1] text-[#373435]">
+                      <tr>
+                        <th className="p-3 text-left">Coronary Stent Type</th>
+                        <th className="p-3 text-right">Ceiling Rate (Incl. GST)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-t border-black/6">
+                        <td className="p-3">Bare Metal Stent (BMS)</td>
+                        <td className="p-3 text-right font-bold">₹10,620</td>
+                      </tr>
+                      <tr className="border-t border-black/6">
+                        <td className="p-3">Drug-Eluting Stent (DES)</td>
+                        <td className="p-3 text-right font-bold">₹38,200</td>
+                      </tr>
+                      <tr className="border-t border-black/6">
+                        <td className="p-3">Bioresorbable Vascular Scaffold (BVS)</td>
+                        <td className="p-3 text-right font-bold">₹38,200</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                )}
+                <div className="flex justify-end">
+                  <button
+                    type="button"
+                    onClick={() => setPricingModal(null)}
+                    className="px-5 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Legal Modal */}
+      <AnimatePresence>
+        {legalModal && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4"
+            onClick={() => setLegalModal(null)}
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.96, y: 10 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.96 }}
+              transition={{ duration: 0.2, ease: SMOOTH_EASE }}
+              onClick={(e) => e.stopPropagation()}
+              className="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden"
+            >
+              <div className="bg-[#373435] text-white px-5 py-4 flex items-center justify-between">
+                <h4 className="font-bold text-sm sm:text-base">
+                  {legalModal === 'privacy' && 'Privacy Policy — Simran Hospital'}
+                  {legalModal === 'biomedical' && 'Bio Medical Waste Management'}
+                  {legalModal === 'sitemap' && 'Simran Hospital Sitemap'}
+                </h4>
+                <button
+                  type="button"
+                  onClick={() => setLegalModal(null)}
+                  className="p-1 rounded-full hover:bg-white/15"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+              <div className="p-6 text-sm text-[#555555]">
+                {legalModal === 'privacy' && (
+                  <p className="leading-relaxed">
+                    Simran Hospital protects patient medical records and contact details under strict healthcare confidentiality protocols. Online appointment and inquiry details are used strictly for clinical coordination.
+                  </p>
+                )}
+                {legalModal === 'biomedical' && (
+                  <p className="leading-relaxed">
+                    Simran Hospital follows Bio-Medical Waste Management Rules with colour-coded segregation at source, daily authorized CBWTF collection, and audited environmental compliance.
+                  </p>
+                )}
+                {legalModal === 'sitemap' && (
+                  <div className="grid grid-cols-2 gap-2.5 text-xs font-semibold">
+                    {[
+                      { label: 'Home', to: '/' },
+                      { label: 'About Us', to: '/overview' },
+                      { label: 'Centres of Excellence', to: '/centres-of-excellence' },
+                      { label: 'Find a Doctor', to: '/find-a-doctor' },
+                      { label: 'Book Appointment', to: '/book-an-appointment' },
+                      { label: 'Health/Lab Packages', to: '/health-lab-packages' },
+                      { label: 'News & Media', to: '/news-and-media' },
+                      { label: 'Paramedics', to: '/paramedics' },
+                      { label: 'Careers', to: '/careers' },
+                      { label: 'Contact Us', to: '/contact-us' },
+                    ].map((l) => (
+                      <Link
+                        key={l.to}
+                        to={l.to}
+                        onClick={() => setLegalModal(null)}
+                        className="text-[#00aecd] hover:underline"
+                      >
+                        {l.label}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </footer>
+  );
+};
