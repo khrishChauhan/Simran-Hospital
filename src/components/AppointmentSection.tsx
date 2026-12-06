@@ -141,10 +141,10 @@ export const AppointmentSection: React.FC = () => {
       <div className="max-w-[1240px] mx-auto px-4">
         <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
           <div>
-            <span className="text-xs font-bold uppercase tracking-widest text-[#00aecd]">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#006c28]">
               Live OPD Scheduling
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#373435] mt-1">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#004448] mt-1">
               Book an Appointment &amp; Check Doctor Availability
             </h2>
             <p className="text-sm text-[#666666] mt-2 max-w-2xl">
@@ -153,7 +153,7 @@ export const AppointmentSection: React.FC = () => {
           </div>
           <Link
             to="/book-an-appointment"
-            className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00aecd] hover:underline shrink-0"
+            className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006c28] hover:underline shrink-0"
           >
             Open Full Month Calendar <ArrowRight className="w-4 h-4" />
           </Link>
@@ -170,7 +170,7 @@ export const AppointmentSection: React.FC = () => {
               <select
                 value={selectedSpecialty}
                 onChange={(e) => setSelectedSpecialty(e.target.value)}
-                className="w-full rounded-xl border border-black/10 bg-white px-3.5 py-2.5 text-sm text-[#373435] focus:outline-none focus:border-[#00aecd]"
+                className="w-full rounded-xl border border-black/10 bg-white px-3.5 py-2.5 text-sm text-[#004448] focus:outline-none focus:border-[#006c28]"
               >
                 {specialtyOptions.map((opt) => (
                   <option key={opt} value={opt}>
@@ -195,8 +195,8 @@ export const AppointmentSection: React.FC = () => {
                       onClick={() => setSelectedDate(d.dateStr)}
                       className={`rounded-2xl p-2.5 text-center border transition-all ${
                         active
-                          ? 'bg-[#00aecd] text-white border-[#00aecd] shadow-sm'
-                          : 'bg-white text-[#373435] border-black/8 hover:border-[#00aecd]'
+                          ? 'bg-[#006c28] text-white border-[#006c28] shadow-sm'
+                          : 'bg-white text-[#004448] border-black/8 hover:border-[#006c28]'
                       }`}
                     >
                       <p
@@ -214,7 +214,7 @@ export const AppointmentSection: React.FC = () => {
                           active
                             ? 'text-white/90'
                             : d.availableDoctorsCount > 0
-                            ? 'text-[#00aecd]'
+                            ? 'text-[#006c28]'
                             : 'text-[#cccccc]'
                         }`}
                       >
@@ -239,8 +239,8 @@ export const AppointmentSection: React.FC = () => {
                     onClick={() => setPeriodFilter(p)}
                     className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-colors ${
                       periodFilter === p
-                        ? 'bg-[#373435] text-white'
-                        : 'bg-white border border-black/8 text-[#666666] hover:border-[#00aecd]'
+                        ? 'bg-[#004448] text-white'
+                        : 'bg-white border border-black/8 text-[#666666] hover:border-[#006c28]'
                     }`}
                   >
                     {p}
@@ -252,7 +252,7 @@ export const AppointmentSection: React.FC = () => {
             {/* Available Only Toggle */}
             <div className="pt-2 border-t border-black/6 flex items-center justify-between">
               <div>
-                <p className="text-xs font-bold text-[#373435]">Available Doctors Only</p>
+                <p className="text-xs font-bold text-[#004448]">Available Doctors Only</p>
                 <p className="text-[11px] text-[#868686]">
                   Hide specialists off on {formatFriendlyDate(selectedDate)}
                 </p>
@@ -263,7 +263,7 @@ export const AppointmentSection: React.FC = () => {
                 aria-checked={availableOnly}
                 onClick={() => setAvailableOnly((v) => !v)}
                 className={`relative w-11 h-6 rounded-full transition-colors ${
-                  availableOnly ? 'bg-[#00aecd]' : 'bg-[#cccccc]'
+                  availableOnly ? 'bg-[#006c28]' : 'bg-[#cccccc]'
                 }`}
               >
                 <span
@@ -284,7 +284,7 @@ export const AppointmentSection: React.FC = () => {
               </p>
               <Link
                 to="/find-a-doctor"
-                className="text-xs font-bold text-[#00aecd] hover:underline"
+                className="text-xs font-bold text-[#006c28] hover:underline"
               >
                 Full Doctor Directory &rarr;
               </Link>
@@ -292,7 +292,7 @@ export const AppointmentSection: React.FC = () => {
 
             {doctorCards.length === 0 ? (
               <div className="bg-[#f8fafb] rounded-3xl border border-black/6 p-10 text-center space-y-3">
-                <p className="text-base font-bold text-[#373435]">
+                <p className="text-base font-bold text-[#004448]">
                   No open slots match these filters on {formatFriendlyDate(selectedDate)}
                 </p>
                 <p className="text-xs text-[#666666]">
@@ -304,7 +304,7 @@ export const AppointmentSection: React.FC = () => {
                     setPeriodFilter('All');
                     setAvailableOnly(false);
                   }}
-                  className="px-5 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                  className="px-5 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                 >
                   Show All Doctors &amp; Next Available Dates
                 </button>
@@ -315,30 +315,30 @@ export const AppointmentSection: React.FC = () => {
                   ({ doctor, isWorkingDay, filteredSlots, openFilteredCount, nextAvail }) => (
                     <div
                       key={doctor.id}
-                      className="bg-white rounded-2xl border border-black/8 p-5 shadow-2xs hover:border-[#00aecd]/40 transition-colors"
+                      className="bg-white rounded-2xl border border-black/8 p-5 shadow-2xs hover:border-[#006c28]/40 transition-colors"
                     >
                       <div className="flex flex-wrap items-start justify-between gap-4 pb-4 border-b border-black/5">
                         <div className="flex items-center gap-3.5">
-                          <div className="w-12 h-12 rounded-2xl doctor-amber-bg text-white flex items-center justify-center shrink-0 font-bold text-sm">
+                          <div className="w-12 h-12 rounded-2xl doctor-green-bg text-white flex items-center justify-center shrink-0 font-bold text-sm">
                             {doctor.initials}
                           </div>
                           <div>
                             <div className="flex flex-wrap items-center gap-2">
-                              <h3 className="text-sm sm:text-base font-bold text-[#373435]">
+                              <h3 className="text-sm sm:text-base font-bold text-[#004448]">
                                 {doctor.name}
                               </h3>
-                              <span className="px-2 py-0.5 rounded-full bg-[#f09a23]/12 text-[#b8710f] text-[10px] font-bold">
+                              <span className="px-2 py-0.5 rounded-full bg-[#006c28]/12 text-[#006c28] text-[10px] font-bold">
                                 {doctor.experience}
                               </span>
                             </div>
-                            <p className="text-xs font-semibold text-[#00aecd]">
+                            <p className="text-xs font-semibold text-[#006c28]">
                               {doctor.specialty}
                             </p>
                             <div className="flex flex-wrap items-center gap-3 mt-1 text-[11px] text-[#666666]">
                               <span>Fee: ₹{doctor.consultationFee}</span>
                               <span className="inline-flex items-center gap-1">
                                 {doctor.consultationModes.includes('Video Consult') && (
-                                  <Video className="w-3 h-3 text-[#00aecd]" />
+                                  <Video className="w-3 h-3 text-[#006c28]" />
                                 )}
                                 {doctor.consultationModes.join(' / ')}
                               </span>
@@ -349,8 +349,8 @@ export const AppointmentSection: React.FC = () => {
                         {/* Next Available Pill */}
                         <div className="text-right">
                           {isWorkingDay && openFilteredCount > 0 ? (
-                            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#00aecd]/10 text-[#00aecd] text-[11px] font-bold">
-                              <span className="w-1.5 h-1.5 rounded-full bg-[#00aecd]" />
+                            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#006c28]/10 text-[#006c28] text-[11px] font-bold">
+                              <span className="w-1.5 h-1.5 rounded-full bg-[#006c28]" />
                               {openFilteredCount} slot{openFilteredCount === 1 ? '' : 's'} open
                             </span>
                           ) : nextAvail ? (
@@ -387,7 +387,7 @@ export const AppointmentSection: React.FC = () => {
                                   }
                                   className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
                                     isAvail
-                                      ? 'bg-white border border-[#00aecd]/40 text-[#00aecd] hover:bg-[#00aecd] hover:text-white'
+                                      ? 'bg-white border border-[#006c28]/40 text-[#006c28] hover:bg-[#006c28] hover:text-white'
                                       : 'bg-[#f1f1f1] border border-transparent text-[#aaaaaa] line-through cursor-not-allowed'
                                   }`}
                                 >
@@ -410,7 +410,7 @@ export const AppointmentSection: React.FC = () => {
                                   setSelectedDate(nextAvail.dateStr);
                                   setPeriodFilter('All');
                                 }}
-                                className="inline-flex items-center gap-1 text-xs font-bold text-[#00aecd] hover:underline"
+                                className="inline-flex items-center gap-1 text-xs font-bold text-[#006c28] hover:underline"
                               >
                                 <Sparkles className="w-3.5 h-3.5" />
                                 Jump to Next Available ({formatFriendlyDate(nextAvail.dateStr)})
@@ -446,7 +446,7 @@ export const AppointmentSection: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-3xl max-w-md w-full shadow-2xl overflow-hidden"
             >
-              <div className="bg-[#00aecd] text-white px-5 py-4 flex items-center justify-between">
+              <div className="bg-[#006c28] text-white px-5 py-4 flex items-center justify-between">
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-wider text-white/85">
                     Instant Slot Reservation
@@ -465,8 +465,8 @@ export const AppointmentSection: React.FC = () => {
 
               {confirmedAppt ? (
                 <div className="p-6 text-center space-y-3">
-                  <CheckCircle2 className="w-12 h-12 text-[#00aecd] mx-auto" />
-                  <h4 className="text-lg font-bold text-[#373435]">
+                  <CheckCircle2 className="w-12 h-12 text-[#006c28] mx-auto" />
+                  <h4 className="text-lg font-bold text-[#004448]">
                     Confirmed • {confirmedAppt.referenceId}
                   </h4>
                   <p className="text-xs text-[#666666] leading-relaxed">
@@ -478,14 +478,14 @@ export const AppointmentSection: React.FC = () => {
                     <Link
                       to="/book-an-appointment"
                       onClick={() => setQuickBook(null)}
-                      className="px-4 py-2 rounded-full border border-[#00aecd] text-[#00aecd] text-xs font-bold"
+                      className="px-4 py-2 rounded-full border border-[#006c28] text-[#006c28] text-xs font-bold"
                     >
                       View in My Bookings
                     </Link>
                     <button
                       type="button"
                       onClick={() => setQuickBook(null)}
-                      className="px-5 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                      className="px-5 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                     >
                       Done
                     </button>
@@ -495,19 +495,19 @@ export const AppointmentSection: React.FC = () => {
                 <form onSubmit={handleQuickBookSubmit} className="p-6 space-y-4">
                   <div className="bg-[#f8fafb] border border-black/6 rounded-2xl p-3.5 flex items-center justify-between text-xs">
                     <div>
-                      <p className="font-bold text-[#373435]">
+                      <p className="font-bold text-[#004448]">
                         {formatFriendlyDate(quickBook.dateStr)} • {quickBook.timeSlot}
                       </p>
                       <p className="text-[#666666]">{quickBook.doctor.specialty}</p>
                     </div>
-                    <span className="font-extrabold text-[#00aecd] text-sm">
+                    <span className="font-extrabold text-[#006c28] text-sm">
                       ₹{quickBook.doctor.consultationFee}
                     </span>
                   </div>
 
                   {/* Consultation Mode */}
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1.5">
+                    <label className="block text-xs font-bold text-[#004448] mb-1.5">
                       Consultation Mode
                     </label>
                     <div className="grid grid-cols-2 gap-2">
@@ -518,7 +518,7 @@ export const AppointmentSection: React.FC = () => {
                           onClick={() => setMode(m)}
                           className={`py-2 px-3 rounded-xl text-xs font-bold border transition-colors ${
                             mode === m
-                              ? 'bg-[#00aecd]/10 border-[#00aecd] text-[#00aecd]'
+                              ? 'bg-[#006c28]/10 border-[#006c28] text-[#006c28]'
                               : 'bg-white border-black/10 text-[#666666]'
                           }`}
                         >
@@ -529,7 +529,7 @@ export const AppointmentSection: React.FC = () => {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Patient Name *
                     </label>
                     <input
@@ -538,12 +538,12 @@ export const AppointmentSection: React.FC = () => {
                       value={patientName}
                       onChange={(e) => setPatientName(e.target.value)}
                       placeholder="Full name"
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Mobile Number *
                     </label>
                     <input
@@ -552,21 +552,21 @@ export const AppointmentSection: React.FC = () => {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+91 98XXX XXXXX"
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     />
                   </div>
 
                   <div className="flex items-center justify-between gap-3 pt-1">
                     <Link
                       to={`/book-an-appointment?doctor=${encodeURIComponent(quickBook.doctor.name)}&specialty=${encodeURIComponent(quickBook.doctor.specialty)}&date=${quickBook.dateStr}&slot=${encodeURIComponent(quickBook.timeSlot)}`}
-                      className="text-xs font-bold text-[#666666] hover:text-[#00aecd] inline-flex items-center gap-1"
+                      className="text-xs font-bold text-[#666666] hover:text-[#006c28] inline-flex items-center gap-1"
                     >
                       <UserRound className="w-3.5 h-3.5" />
                       Full Scheduler
                     </Link>
                     <button
                       type="submit"
-                      className="inline-flex items-center gap-1.5 px-6 py-2.5 rounded-full bg-[#00aecd] hover:bg-[#0197b3] text-white text-xs font-bold uppercase"
+                      className="inline-flex items-center gap-1.5 px-6 py-2.5 rounded-full bg-[#006c28] hover:bg-[#004448] text-white text-xs font-bold uppercase"
                     >
                       <CalendarCheck className="w-4 h-4" />
                       Confirm Slot

@@ -41,24 +41,24 @@ import {
 const HERO_SLIDES = [
   {
     id: 'slide-1',
-    image: '/images/hospital-exterior.jpg',
-    badge: '350-Bed Multi-Specialty Campus',
+    image: '/images/hero-1.jpg',
+    badge: 'Simran Hospital • East Wing & Lawns',
     liveTitle: '24x7 Trauma & Cardiac Cath Lab',
     liveSub: 'Door-to-Balloon < 45 mins • Instant Triage',
   },
   {
     id: 'slide-2',
-    image: '/images/cardiac-icu.jpg',
-    badge: '85+ Critical Care ICU Beds',
+    image: '/images/hero-2.jpg',
+    badge: 'Simran Hospital • Main Campus Gateway',
     liveTitle: 'Round-the-Clock Intensivist Care',
     liveSub: 'MICU, CCU, Neuro ICU & Level III NICU',
   },
   {
     id: 'slide-3',
-    image: '/images/modular-ot.jpg',
-    badge: '8 Class-100 Modular OTs',
+    image: '/images/hero-3.jpg',
+    badge: 'Simran Hospital • Clinical Block Entrance',
     liveTitle: 'Minimally Invasive Keyhole Surgery',
-    liveSub: '4K Laparoscopy, Joint Replacement & Laser Care',
+    liveSub: 'Class-100 Modular OTs & Multi-Specialty OPD',
   },
 ];
 
@@ -168,12 +168,12 @@ export const HomePage: React.FC = () => {
   return (
     <div className="bg-white">
       {/* 1. Modern Split / Editorial Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#f7fbfc] to-white pt-10 pb-14 lg:pt-14 lg:pb-20 border-b border-black/5">
-        {/* Subtle ambient #00aecd radial glow */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#f4faf5] to-white pt-10 pb-14 lg:pt-14 lg:pb-20 border-b border-black/5">
+        {/* Subtle ambient #006c28 radial glow */}
         <div
           className="pointer-events-none absolute -top-32 right-0 w-[560px] h-[560px] rounded-full opacity-25 blur-3xl"
           style={{
-            background: 'radial-gradient(circle, rgba(0,174,205,0.28) 0%, rgba(255,255,255,0) 70%)',
+            background: 'radial-gradient(circle, rgba(0,108,40,0.28) 0%, rgba(255,255,255,0) 70%)',
           }}
         />
 
@@ -185,7 +185,7 @@ export const HomePage: React.FC = () => {
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.45, ease: SMOOTH_EASE }}
-                className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#00aecd]/10 text-[#00aecd] text-xs font-bold tracking-wide"
+                className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#006c28]/10 text-[#006c28] text-xs font-bold tracking-wide"
               >
                 <ShieldCheck className="w-4 h-4" />
                 NABH-Aligned Multi-Specialty Care
@@ -195,10 +195,10 @@ export const HomePage: React.FC = () => {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.55, delay: 0.06, ease: SMOOTH_EASE }}
-                className="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-[#373435] leading-[1.12]"
+                className="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-[#004448] leading-[1.12]"
               >
                 Compassionate Care.{' '}
-                <span className="text-[#00aecd]">Clinical Precision.</span>
+                <span className="text-[#006c28]">Clinical Precision.</span>
               </motion.h1>
 
               <motion.p
@@ -218,13 +218,13 @@ export const HomePage: React.FC = () => {
               >
                 <Link
                   to="/book-an-appointment"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#00aecd] hover:bg-[#0197b3] text-white text-xs sm:text-sm font-bold shadow-[0_8px_24px_rgba(0,174,205,0.3)] hover:shadow-[0_10px_28px_rgba(0,174,205,0.4)] transition-all"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#006c28] hover:bg-[#004448] text-white text-xs sm:text-sm font-bold shadow-[0_8px_24px_rgba(0,108,40,0.3)] hover:shadow-[0_10px_28px_rgba(0,108,40,0.4)] transition-all"
                 >
                   Book Appointment <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
                   to="/centres-of-excellence"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-black/12 text-[#373435] hover:border-[#00aecd] hover:text-[#00aecd] text-xs sm:text-sm font-bold transition-colors bg-white"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-black/12 text-[#004448] hover:border-[#006c28] hover:text-[#006c28] text-xs sm:text-sm font-bold transition-colors bg-white"
                 >
                   Explore Centres
                 </Link>
@@ -239,10 +239,10 @@ export const HomePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={openQuickSearch}
-                  className="w-full sm:w-auto min-w-[300px] flex items-center justify-between gap-4 px-4 py-2.5 rounded-2xl bg-white border border-black/8 shadow-xs hover:border-[#00aecd]/60 text-left transition-colors group"
+                  className="w-full sm:w-auto min-w-[300px] flex items-center justify-between gap-4 px-4 py-2.5 rounded-2xl bg-white border border-black/8 shadow-xs hover:border-[#006c28]/60 text-left transition-colors group"
                 >
-                  <span className="inline-flex items-center gap-2.5 text-xs text-[#868686] group-hover:text-[#373435]">
-                    <Search className="w-4 h-4 text-[#00aecd]" />
+                  <span className="inline-flex items-center gap-2.5 text-xs text-[#868686] group-hover:text-[#004448]">
+                    <Search className="w-4 h-4 text-[#006c28]" />
                     Find a doctor, treatment, or lab package...
                   </span>
                   <span className="px-2 py-0.5 rounded bg-[#f1f1f1] text-[10px] font-bold text-[#666666]">
@@ -259,7 +259,7 @@ export const HomePage: React.FC = () => {
               transition={{ duration: 0.65, ease: SMOOTH_EASE }}
               className="lg:col-span-6 relative"
             >
-              <div className="relative h-[320px] sm:h-[400px] lg:h-[440px] rounded-3xl overflow-hidden shadow-[0_24px_60px_rgba(8,59,84,0.14)] border border-black/6 bg-[#f1f1f1]">
+              <div className="relative h-[380px] sm:h-[440px] lg:h-[480px] rounded-3xl overflow-hidden shadow-[0_24px_60px_rgba(0,68,72,0.14)] border border-black/6 bg-[#f1f1f1]">
                 <AnimatePresence mode="wait">
                   <motion.img
                     key={activeSlide.id}
@@ -269,32 +269,54 @@ export const HomePage: React.FC = () => {
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.6, ease: SMOOTH_EASE }}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-center"
                   />
                 </AnimatePresence>
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
 
                 {/* Top-Left Minimal Badge */}
-                <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md text-[11px] font-bold text-[#373435] shadow-sm">
+                <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md text-[11px] font-bold text-[#004448] shadow-sm">
                   {activeSlide.badge}
+                </div>
+
+                {/* Top-Right Prev/Next Slide Arrows */}
+                <div className="absolute top-4 right-4 flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setHeroIndex((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)
+                    }
+                    aria-label="Previous hero photo"
+                    className="w-8 h-8 rounded-full bg-white/85 hover:bg-white text-[#004448] flex items-center justify-center shadow-sm transition-colors"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setHeroIndex((prev) => (prev + 1) % HERO_SLIDES.length)}
+                    aria-label="Next hero photo"
+                    className="w-8 h-8 rounded-full bg-white/85 hover:bg-white text-[#004448] flex items-center justify-center shadow-sm transition-colors"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
                 </div>
 
                 {/* Bottom-Left Floating Glass Highlight Card */}
                 <div className="absolute bottom-4 left-4 right-4 sm:right-auto sm:max-w-xs rounded-2xl bg-white/90 backdrop-blur-md p-4 shadow-lg border border-white/60">
                   <div className="flex items-center gap-2.5">
-                    <div className="w-9 h-9 rounded-xl bg-[#00aecd] text-white flex items-center justify-center shrink-0">
+                    <div className="w-9 h-9 rounded-xl bg-[#006c28] text-white flex items-center justify-center shrink-0">
                       <HeartPulse className="w-5 h-5" />
                     </div>
                     <div>
-                      <p className="text-xs font-bold text-[#373435]">{activeSlide.liveTitle}</p>
+                      <p className="text-xs font-bold text-[#004448]">{activeSlide.liveTitle}</p>
                       <p className="text-[11px] text-[#666666]">{activeSlide.liveSub}</p>
                     </div>
                   </div>
                 </div>
 
                 {/* Subtle Bottom-Right Slide Controls */}
-                <div className="hidden sm:flex absolute bottom-4 right-4 items-center gap-1.5 bg-black/35 backdrop-blur-md rounded-full p-1">
+                <div className="flex absolute bottom-4 right-4 items-center gap-1.5 bg-black/35 backdrop-blur-md rounded-full p-1">
                   {HERO_SLIDES.map((s, idx) => (
                     <button
                       key={s.id}
@@ -321,7 +343,7 @@ export const HomePage: React.FC = () => {
                     idx > 0 ? 'lg:border-l lg:border-black/6 lg:pl-6' : ''
                   }`}
                 >
-                  <p className="text-2xl sm:text-3xl font-extrabold text-[#00aecd]">
+                  <p className="text-2xl sm:text-3xl font-extrabold text-[#006c28]">
                     <AnimatedCounter value={m.value} />
                   </p>
                   <p className="text-xs font-semibold text-[#666666] mt-0.5">{m.label}</p>
@@ -337,10 +359,10 @@ export const HomePage: React.FC = () => {
         <div className="max-w-[1240px] mx-auto px-4">
           <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-[#00aecd]">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#006c28]">
                 Specialized Care
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#373435] mt-1">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#004448] mt-1">
                 Centres of Excellence
               </h2>
               <p className="text-sm text-[#666666] mt-2 max-w-xl">
@@ -349,7 +371,7 @@ export const HomePage: React.FC = () => {
             </div>
             <Link
               to="/centres-of-excellence"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00aecd] hover:underline shrink-0"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006c28] hover:underline shrink-0"
             >
               Browse All 16 Departments <ArrowRight className="w-4 h-4" />
             </Link>
@@ -365,14 +387,14 @@ export const HomePage: React.FC = () => {
                   type="button"
                   onClick={() => setCentreFilter(filter)}
                   className={`relative px-4 py-2 rounded-full text-xs font-bold transition-colors ${
-                    active ? 'text-white' : 'text-[#666666] hover:text-[#373435] bg-white border border-black/6'
+                    active ? 'text-white' : 'text-[#666666] hover:text-[#004448] bg-white border border-black/6'
                   }`}
                 >
                   {active && (
                     <motion.span
                       layoutId="centreFilterPill"
                       transition={{ type: 'spring', stiffness: 360, damping: 30 }}
-                      className="absolute inset-0 rounded-full bg-[#00aecd] shadow-sm"
+                      className="absolute inset-0 rounded-full bg-[#006c28] shadow-sm"
                     />
                   )}
                   <span className="relative z-10">{filter}</span>
@@ -402,14 +424,14 @@ export const HomePage: React.FC = () => {
                   >
                     <div>
                       <div className="flex items-center justify-between mb-4">
-                        <div className="w-11 h-11 rounded-xl bg-[#00aecd]/10 text-[#00aecd] group-hover:bg-[#00aecd] group-hover:text-white transition-colors flex items-center justify-center">
+                        <div className="w-11 h-11 rounded-xl bg-[#006c28]/10 text-[#006c28] group-hover:bg-[#006c28] group-hover:text-white transition-colors flex items-center justify-center">
                           <SpecialtyIcon iconName={spec.iconName} className="w-5 h-5" />
                         </div>
                         <span className="text-[11px] font-bold text-[#868686]">
                           {spec.stats[0]?.value}
                         </span>
                       </div>
-                      <h3 className="text-sm font-bold text-[#373435] group-hover:text-[#00aecd] transition-colors mb-1.5">
+                      <h3 className="text-sm font-bold text-[#004448] group-hover:text-[#006c28] transition-colors mb-1.5">
                         {spec.title}
                       </h3>
                       <p className="text-xs text-[#666666] leading-relaxed line-clamp-2">
@@ -417,7 +439,7 @@ export const HomePage: React.FC = () => {
                       </p>
                     </div>
 
-                    <div className="mt-5 pt-3 border-t border-black/5 flex items-center justify-between text-xs font-bold text-[#00aecd]">
+                    <div className="mt-5 pt-3 border-t border-black/5 flex items-center justify-between text-xs font-bold text-[#006c28]">
                       <span>Explore</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                     </div>
@@ -436,9 +458,9 @@ export const HomePage: React.FC = () => {
           <Reveal className="lg:col-span-6 relative">
             <div className="rounded-3xl overflow-hidden shadow-xl border border-black/6">
               <img
-                src="/images/hospital-exterior.jpg"
-                alt="Simran Hospital Campus"
-                className="w-full h-[340px] sm:h-[400px] object-cover"
+                src="/images/hero-3.jpg"
+                alt="Simran Hospital Clinical Entrance"
+                className="w-full h-[360px] sm:h-[420px] object-cover object-center"
               />
             </div>
             <div className="sm:absolute sm:-bottom-5 sm:right-6 mt-4 sm:mt-0 bg-white rounded-2xl px-5 py-3.5 shadow-xl border border-black/6 inline-flex items-center gap-3">
@@ -446,8 +468,8 @@ export const HomePage: React.FC = () => {
                 <Sparkles className="w-5 h-5" />
               </div>
               <div>
-                <p className="text-xs font-bold text-[#373435]">
-                  &ldquo;Caring for what matters the most&rdquo;
+                <p className="text-xs font-bold text-[#004448]">
+                  &ldquo;Care • Compassion • Commitment&rdquo;
                 </p>
                 <p className="text-[11px] text-[#868686]">Ethical Tertiary Care</p>
               </div>
@@ -456,10 +478,10 @@ export const HomePage: React.FC = () => {
 
           {/* Right: Editorial Copy & Highlights */}
           <Reveal delay={0.1} className="lg:col-span-6 space-y-5">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#00aecd]">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#006c28]">
               About Simran Hospital
             </span>
-            <h2 className="text-2xl sm:text-4xl font-bold text-[#373435] leading-tight">
+            <h2 className="text-2xl sm:text-4xl font-bold text-[#004448] leading-tight">
               Built Around Trust, Safety &amp; Clinical Warmth
             </h2>
             <p className="text-sm sm:text-base text-[#666666] leading-relaxed">
@@ -482,9 +504,9 @@ export const HomePage: React.FC = () => {
                 },
               ].map((item) => (
                 <div key={item.title} className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-[#00aecd] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#006c28] shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-sm font-bold text-[#373435]">{item.title}</p>
+                    <p className="text-sm font-bold text-[#004448]">{item.title}</p>
                     <p className="text-xs text-[#666666]">{item.desc}</p>
                   </div>
                 </div>
@@ -494,13 +516,13 @@ export const HomePage: React.FC = () => {
             <div className="pt-3 flex flex-wrap gap-3">
               <Link
                 to="/overview"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#373435] hover:bg-[#00aecd] text-white text-xs font-bold uppercase tracking-wide transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#004448] hover:bg-[#006c28] text-white text-xs font-bold uppercase tracking-wide transition-colors"
               >
                 Know More <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 to="/health-lab-packages"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-black/12 text-[#373435] hover:border-[#00aecd] hover:text-[#00aecd] text-xs font-bold uppercase tracking-wide transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-black/12 text-[#004448] hover:border-[#006c28] hover:text-[#006c28] text-xs font-bold uppercase tracking-wide transition-colors"
               >
                 Preventive Packages
               </Link>
@@ -514,16 +536,16 @@ export const HomePage: React.FC = () => {
         <div className="max-w-[1240px] mx-auto px-4">
           <Reveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-[#00aecd]">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#006c28]">
                 Medical Leadership
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#373435] mt-1">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#004448] mt-1">
                 Meet Our Featured Specialists
               </h2>
             </div>
             <Link
               to="/find-a-doctor"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00aecd] hover:underline"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006c28] hover:underline"
             >
               View All Doctors <ArrowRight className="w-4 h-4" />
             </Link>
@@ -535,19 +557,19 @@ export const HomePage: React.FC = () => {
                 <div className="h-full bg-white rounded-2xl border border-black/6 p-5 shadow-2xs hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                   <div>
                     <div className="flex items-center gap-3.5 mb-4">
-                      <div className="w-14 h-14 rounded-2xl doctor-amber-bg text-white flex items-center justify-center shrink-0 shadow-sm">
+                      <div className="w-14 h-14 rounded-2xl doctor-green-bg text-white flex items-center justify-center shrink-0 shadow-sm">
                         <UserRound className="w-7 h-7" />
                       </div>
                       <div className="min-w-0">
-                        <span className="inline-block px-2 py-0.5 rounded-full bg-[#f09a23]/12 text-[#b8710f] text-[10px] font-bold">
+                        <span className="inline-block px-2 py-0.5 rounded-full bg-[#006c28]/12 text-[#006c28] text-[10px] font-bold">
                           {doc.experience}
                         </span>
-                        <h3 className="text-sm font-bold text-[#373435] truncate mt-1">
+                        <h3 className="text-sm font-bold text-[#004448] truncate mt-1">
                           {doc.name}
                         </h3>
                       </div>
                     </div>
-                    <p className="text-xs font-bold text-[#00aecd] mb-1">{doc.specialty}</p>
+                    <p className="text-xs font-bold text-[#006c28] mb-1">{doc.specialty}</p>
                     <p className="text-xs text-[#666666] line-clamp-2 mb-3">
                       {doc.designation}
                     </p>
@@ -560,13 +582,13 @@ export const HomePage: React.FC = () => {
                   <div className="mt-5 pt-3 border-t border-black/5 flex items-center justify-between">
                     <Link
                       to={`/find-a-doctor?q=${encodeURIComponent(doc.name)}`}
-                      className="text-xs font-semibold text-[#666666] hover:text-[#373435]"
+                      className="text-xs font-semibold text-[#666666] hover:text-[#004448]"
                     >
                       Profile
                     </Link>
                     <Link
                       to={`/book-an-appointment?doctor=${encodeURIComponent(doc.name)}&specialty=${encodeURIComponent(doc.specialty)}`}
-                      className="inline-flex items-center gap-1 text-xs font-bold text-[#00aecd] hover:underline"
+                      className="inline-flex items-center gap-1 text-xs font-bold text-[#006c28] hover:underline"
                     >
                       Book OPD <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
@@ -585,10 +607,10 @@ export const HomePage: React.FC = () => {
       <section id="network" className="py-20 lg:py-24 bg-[#f1f1f1]">
         <div className="max-w-[1240px] mx-auto px-4">
           <Reveal className="text-center mb-10">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#00aecd]">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#006c28]">
               Care Footprint
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#373435] mt-1">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#004448] mt-1">
               Clinical Units &amp; Infrastructure
             </h2>
           </Reveal>
@@ -604,14 +626,14 @@ export const HomePage: React.FC = () => {
                     type="button"
                     onClick={() => setNetworkFilter(cat)}
                     className={`relative px-4 py-2 rounded-full text-xs font-bold transition-colors ${
-                      active ? 'text-white' : 'text-[#666666] hover:text-[#373435] bg-[#f8fafb]'
+                      active ? 'text-white' : 'text-[#666666] hover:text-[#004448] bg-[#f8fafb]'
                     }`}
                   >
                     {active && (
                       <motion.span
                         layoutId="networkTabPill"
                         transition={{ type: 'spring', stiffness: 360, damping: 30 }}
-                        className="absolute inset-0 rounded-full bg-[#00aecd]"
+                        className="absolute inset-0 rounded-full bg-[#006c28]"
                       />
                     )}
                     <span className="relative z-10">{cat}</span>
@@ -628,35 +650,35 @@ export const HomePage: React.FC = () => {
                   initial={{ opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.25, ease: SMOOTH_EASE }}
-                  className="rounded-2xl bg-[#f8fafb] border border-black/5 p-5 flex flex-col justify-between hover:border-[#00aecd]/40 transition-colors"
+                  className="rounded-2xl bg-[#f8fafb] border border-black/5 p-5 flex flex-col justify-between hover:border-[#006c28]/40 transition-colors"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <div className="w-9 h-9 rounded-xl bg-[#00aecd]/12 text-[#00aecd] flex items-center justify-center">
+                      <div className="w-9 h-9 rounded-xl bg-[#006c28]/12 text-[#006c28] flex items-center justify-center">
                         <Hospital className="w-4 h-4" />
                       </div>
                       <span className="px-2.5 py-0.5 rounded-full bg-white text-[10px] font-bold text-[#666666] border border-black/6">
                         {facility.category}
                       </span>
                     </div>
-                    <h3 className="text-sm font-bold text-[#373435] mb-1">{facility.name}</h3>
+                    <h3 className="text-sm font-bold text-[#004448] mb-1">{facility.name}</h3>
                     <p className="text-xs font-semibold text-[#f1624b] mb-2">{facility.type}</p>
                     <p className="text-xs text-[#666666] flex items-start gap-1.5 mb-3">
-                      <MapPin className="w-3.5 h-3.5 text-[#00aecd] shrink-0 mt-0.5" />
+                      <MapPin className="w-3.5 h-3.5 text-[#006c28] shrink-0 mt-0.5" />
                       <span>{facility.address}</span>
                     </p>
-                    <p className="text-[11px] font-bold text-[#373435] bg-white px-3 py-1.5 rounded-lg border border-black/5 mb-3">
+                    <p className="text-[11px] font-bold text-[#004448] bg-white px-3 py-1.5 rounded-lg border border-black/5 mb-3">
                       {facility.bedsOrCapacity}
                     </p>
                   </div>
                   <div className="pt-3 border-t border-black/5 flex items-center justify-between text-xs">
-                    <span className="font-bold text-[#373435] inline-flex items-center gap-1">
+                    <span className="font-bold text-[#004448] inline-flex items-center gap-1">
                       <Phone className="w-3.5 h-3.5 text-[#f1624b]" />
                       {facility.phone}
                     </span>
                     <Link
                       to="/book-an-appointment"
-                      className="font-bold text-[#00aecd] hover:underline"
+                      className="font-bold text-[#006c28] hover:underline"
                     >
                       Book Visit
                     </Link>
@@ -675,10 +697,10 @@ export const HomePage: React.FC = () => {
           <div>
             <Reveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-[#00aecd]">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#006c28]">
                   Patient Speaks
                 </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#373435] mt-1">
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#004448] mt-1">
                   Stories of Recovery &amp; Trust
                 </h2>
               </div>
@@ -687,7 +709,7 @@ export const HomePage: React.FC = () => {
                   type="button"
                   onClick={() => setTestimonialPage((p) => (p + 1) % 2)}
                   aria-label="Previous testimonials"
-                  className="w-9 h-9 rounded-full border border-black/10 hover:border-[#00aecd] hover:text-[#00aecd] flex items-center justify-center transition-colors"
+                  className="w-9 h-9 rounded-full border border-black/10 hover:border-[#006c28] hover:text-[#006c28] flex items-center justify-center transition-colors"
                 >
                   <ChevronLeft className="w-4 h-4" />
                 </button>
@@ -695,13 +717,13 @@ export const HomePage: React.FC = () => {
                   type="button"
                   onClick={() => setTestimonialPage((p) => (p + 1) % 2)}
                   aria-label="Next testimonials"
-                  className="w-9 h-9 rounded-full border border-black/10 hover:border-[#00aecd] hover:text-[#00aecd] flex items-center justify-center transition-colors"
+                  className="w-9 h-9 rounded-full border border-black/10 hover:border-[#006c28] hover:text-[#006c28] flex items-center justify-center transition-colors"
                 >
                   <ChevronRight className="w-4 h-4" />
                 </button>
                 <Link
                   to="/news-and-media#testimonials"
-                  className="ml-2 text-xs font-bold text-[#00aecd] hover:underline"
+                  className="ml-2 text-xs font-bold text-[#006c28] hover:underline"
                 >
                   View All
                 </Link>
@@ -720,11 +742,11 @@ export const HomePage: React.FC = () => {
                 {visibleTestimonials.map((t) => (
                   <div
                     key={t.id}
-                    className="rounded-2xl bg-[#f8fafb] border border-black/6 border-t-2 border-t-[#00aecd] p-6 flex flex-col justify-between"
+                    className="rounded-2xl bg-[#f8fafb] border border-black/6 border-t-2 border-t-[#006c28] p-6 flex flex-col justify-between"
                   >
                     <div>
                       <div className="flex items-center justify-between mb-4">
-                        <Quote className="w-5 h-5 text-[#00aecd]" />
+                        <Quote className="w-5 h-5 text-[#006c28]" />
                         <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-white text-[#666666] border border-black/6">
                           {t.procedure}
                         </span>
@@ -734,8 +756,8 @@ export const HomePage: React.FC = () => {
                       </p>
                     </div>
                     <div className="pt-4 border-t border-black/5">
-                      <p className="text-sm font-bold text-[#373435]">{t.patientName}</p>
-                      <p className="text-xs text-[#00aecd] font-semibold mt-0.5">
+                      <p className="text-sm font-bold text-[#004448]">{t.patientName}</p>
+                      <p className="text-xs text-[#006c28] font-semibold mt-0.5">
                         {t.department}
                       </p>
                       <p className="text-[11px] text-[#868686]">Treated by {t.doctorName}</p>
@@ -750,16 +772,16 @@ export const HomePage: React.FC = () => {
           <div>
             <Reveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-[#00aecd]">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#006c28]">
                   Latest at Simran
                 </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#373435] mt-1">
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#004448] mt-1">
                   News, Medical Insights &amp; Campus Tour
                 </h2>
               </div>
               <Link
                 to="/news-and-media"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00aecd] hover:underline"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006c28] hover:underline"
               >
                 All News &amp; Media <ArrowRight className="w-4 h-4" />
               </Link>
@@ -782,10 +804,10 @@ export const HomePage: React.FC = () => {
                         </span>
                       </div>
                       <div className="p-6">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#00aecd]">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#006c28]">
                           {item.category}
                         </span>
-                        <h3 className="text-base font-bold text-[#373435] mt-1 mb-2 leading-snug">
+                        <h3 className="text-base font-bold text-[#004448] mt-1 mb-2 leading-snug">
                           {item.title}
                         </h3>
                         <p className="text-xs text-[#666666] leading-relaxed line-clamp-3">
@@ -797,7 +819,7 @@ export const HomePage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => setSelectedNews(item)}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00aecd] hover:underline"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006c28] hover:underline"
                       >
                         Read Announcement <ArrowRight className="w-3.5 h-3.5" />
                       </button>
@@ -821,11 +843,11 @@ export const HomePage: React.FC = () => {
                       </span>
                     </div>
                     <div className="p-6">
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#00aecd] inline-flex items-center gap-1">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#006c28] inline-flex items-center gap-1">
                         <BookOpen className="w-3.5 h-3.5" />
                         {featuredBlog.category} • {featuredBlog.readTime}
                       </span>
-                      <h3 className="text-base font-bold text-[#373435] mt-1 mb-2 leading-snug">
+                      <h3 className="text-base font-bold text-[#004448] mt-1 mb-2 leading-snug">
                         {featuredBlog.title}
                       </h3>
                       <p className="text-xs text-[#666666] leading-relaxed line-clamp-3">
@@ -837,7 +859,7 @@ export const HomePage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setSelectedBlog(featuredBlog)}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00aecd] hover:underline"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006c28] hover:underline"
                     >
                       Read Article <ArrowRight className="w-3.5 h-3.5" />
                     </button>
@@ -855,8 +877,8 @@ export const HomePage: React.FC = () => {
                       className="relative h-48 w-full overflow-hidden text-left block"
                     >
                       <img
-                        src="/images/health-camp.jpg"
-                        alt="Simran Hospital Corporate Overview"
+                        src="/images/hero-2.jpg"
+                        alt="Simran Hospital Campus Overview"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
@@ -869,10 +891,10 @@ export const HomePage: React.FC = () => {
                       </span>
                     </button>
                     <div className="p-6">
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#00aecd]">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#006c28]">
                         Virtual Walkthrough
                       </span>
-                      <h3 className="text-base font-bold text-[#373435] mt-1 mb-2 leading-snug">
+                      <h3 className="text-base font-bold text-[#004448] mt-1 mb-2 leading-snug">
                         Simran Hospital || Corporate Overview &amp; Outreach
                       </h3>
                       <p className="text-xs text-[#666666] leading-relaxed">
@@ -884,7 +906,7 @@ export const HomePage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setVideoModalOpen(true)}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00aecd] hover:underline"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006c28] hover:underline"
                     >
                       Watch Overview <ArrowRight className="w-3.5 h-3.5" />
                     </button>
@@ -914,7 +936,7 @@ export const HomePage: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden"
             >
-              <div className="bg-[#00aecd] text-white px-5 py-4 flex items-center justify-between">
+              <div className="bg-[#006c28] text-white px-5 py-4 flex items-center justify-between">
                 <span className="text-xs font-bold uppercase tracking-wider">
                   {selectedNews.category} • {selectedNews.date}
                 </span>
@@ -927,8 +949,8 @@ export const HomePage: React.FC = () => {
                 </button>
               </div>
               <div className="p-6 space-y-3">
-                <h3 className="text-lg font-bold text-[#373435]">{selectedNews.title}</h3>
-                <p className="text-xs font-semibold text-[#00aecd] flex items-center gap-1.5">
+                <h3 className="text-lg font-bold text-[#004448]">{selectedNews.title}</h3>
+                <p className="text-xs font-semibold text-[#006c28] flex items-center gap-1.5">
                   <MapPin className="w-3.5 h-3.5" />
                   {selectedNews.location}
                 </p>
@@ -937,14 +959,14 @@ export const HomePage: React.FC = () => {
                   <Link
                     to="/book-an-appointment"
                     onClick={() => setSelectedNews(null)}
-                    className="px-4 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                    className="px-4 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                   >
                     Book Consultation
                   </Link>
                   <button
                     type="button"
                     onClick={() => setSelectedNews(null)}
-                    className="px-4 py-2 rounded-full bg-[#f1f1f1] text-[#373435] text-xs font-bold"
+                    className="px-4 py-2 rounded-full bg-[#f1f1f1] text-[#004448] text-xs font-bold"
                   >
                     Close
                   </button>
@@ -973,7 +995,7 @@ export const HomePage: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden"
             >
-              <div className="bg-[#00aecd] text-white px-5 py-4 flex items-center justify-between">
+              <div className="bg-[#006c28] text-white px-5 py-4 flex items-center justify-between">
                 <span className="text-xs font-bold uppercase tracking-wider">
                   {selectedBlog.category} • {selectedBlog.readTime}
                 </span>
@@ -986,7 +1008,7 @@ export const HomePage: React.FC = () => {
                 </button>
               </div>
               <div className="p-6 space-y-3">
-                <h3 className="text-lg font-bold text-[#373435]">{selectedBlog.title}</h3>
+                <h3 className="text-lg font-bold text-[#004448]">{selectedBlog.title}</h3>
                 <p className="text-xs text-[#868686]">
                   {selectedBlog.author} • {selectedBlog.date}
                 </p>
@@ -995,7 +1017,7 @@ export const HomePage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setSelectedBlog(null)}
-                    className="px-5 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                    className="px-5 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                   >
                     Close
                   </button>
@@ -1024,7 +1046,7 @@ export const HomePage: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-2xl max-w-2xl w-full shadow-2xl overflow-hidden"
             >
-              <div className="bg-[#373435] text-white px-5 py-3.5 flex items-center justify-between">
+              <div className="bg-[#004448] text-white px-5 py-3.5 flex items-center justify-between">
                 <span className="text-sm font-bold">Simran Hospital || Corporate Overview</span>
                 <button
                   type="button"
@@ -1034,32 +1056,32 @@ export const HomePage: React.FC = () => {
                   <X className="w-5 h-5" />
                 </button>
               </div>
-              <div className="bg-[#082f42] text-white p-6 sm:p-8">
+              <div className="bg-[#004448] text-white p-6 sm:p-8">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 items-center">
                   <img
-                    src="/images/hospital-exterior.jpg"
+                    src="/images/hero-1.jpg"
                     alt="Simran Hospital Campus"
                     className="rounded-2xl h-48 w-full object-cover border border-white/15"
                   />
                   <div className="space-y-3">
-                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#00aecd] text-[10px] font-bold uppercase">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#006c28] text-[10px] font-bold uppercase">
                       <Award className="w-3 h-3" /> Virtual Campus Tour
                     </span>
-                    <h4 className="text-lg font-bold">Caring for What Matters the Most</h4>
+                    <h4 className="text-lg font-bold">Care • Compassion • Commitment</h4>
                     <p className="text-xs text-white/85 leading-relaxed">
                       Explore Simran Hospital’s 350-bed clinical campus featuring Bi-Plane Cath Lab, 8 Modular OTs, 3-Tesla MRI, and 85+ ICU beds.
                     </p>
                     <div className="grid grid-cols-3 gap-2 pt-2 text-center">
                       <div className="bg-white/10 rounded-xl p-2">
-                        <Building2 className="w-4 h-4 mx-auto text-[#31bcd6] mb-1" />
+                        <Building2 className="w-4 h-4 mx-auto text-[#40a404] mb-1" />
                         <p className="text-xs font-bold">350 Beds</p>
                       </div>
                       <div className="bg-white/10 rounded-xl p-2">
-                        <Users className="w-4 h-4 mx-auto text-[#31bcd6] mb-1" />
+                        <Users className="w-4 h-4 mx-auto text-[#40a404] mb-1" />
                         <p className="text-xs font-bold">120+ Docs</p>
                       </div>
                       <div className="bg-white/10 rounded-xl p-2">
-                        <ShieldCheck className="w-4 h-4 mx-auto text-[#31bcd6] mb-1" />
+                        <ShieldCheck className="w-4 h-4 mx-auto text-[#40a404] mb-1" />
                         <p className="text-xs font-bold">24x7 Care</p>
                       </div>
                     </div>
@@ -1069,7 +1091,7 @@ export const HomePage: React.FC = () => {
                   <Link
                     to="/overview"
                     onClick={() => setVideoModalOpen(false)}
-                    className="px-5 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                    className="px-5 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                   >
                     Explore Full Overview
                   </Link>

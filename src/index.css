@@ -3,19 +3,19 @@
 @theme {
   --font-heading: "Montserrat", sans-serif;
   --font-body: "Open Sans", sans-serif;
-  --color-brand-cyan: #00aecd;
-  --color-brand-cyan-dark: #01adce;
-  --color-brand-cyan-light: #31bcd6;
-  --color-brand-accent: #21b8d3;
-  --color-brand-sky: #78c6db;
+  /* Exact palette sampled from the SIMRAN HOSPITAL logo */
+  --color-brand-dark: #004448;
+  --color-brand-green: #006c28;
+  --color-brand-light: #40a404;
+  --color-brand-leaf: #28b800;
+  --color-brand-teal: #00645c;
+  --color-brand-charcoal: #4c4c4c;
   --color-brand-coral: #f1624b;
   --color-brand-red: #e53d34;
-  --color-brand-amber-start: #f09a23;
-  --color-brand-amber-end: #eca620;
-  --color-surface-muted: #f1f1f1;
-  --color-ink-dark: #373435;
-  --color-ink-body: #666666;
-  --color-ink-muted: #868686;
+  --color-surface-muted: #f4faf5;
+  --color-ink-dark: #004448;
+  --color-ink-body: #4c4c4c;
+  --color-ink-muted: #666666;
 }
 
 @layer base {
@@ -44,10 +44,10 @@
   }
 }
 
-.doctor-amber-bg {
-  background: linear-gradient(135deg, #f09a23 0%, #eca620 100%);
+.doctor-green-bg {
+  background: linear-gradient(135deg, #004448 0%, #006c28 60%, #40a404 100%);
 }
 
-.footer-cyan-strip {
-  background: linear-gradient(90deg, #31bcd6 0%, #01adce 100%);
+.footer-green-strip {
+  background: linear-gradient(90deg, #004448 0%, #006c28 55%, #40a404 100%);
 }

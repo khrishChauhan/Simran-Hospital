@@ -121,13 +121,13 @@ export const FindDoctorPage: React.FC = () => {
 
   return (
     <div className="bg-[#f8fafb] min-h-screen pb-20">
-      <section className="bg-gradient-to-b from-[#f0f9fb] to-[#f8fafb] border-b border-black/5 py-12">
+      <section className="bg-gradient-to-b from-[#f4faf5] to-[#f8fafb] border-b border-black/5 py-12">
         <div className="max-w-[1240px] mx-auto px-4">
           <Reveal>
-            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#00aecd] mb-2">
+            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#006c28] mb-2">
               Simran Hospital Medical Directory
             </span>
-            <h1 className="text-3xl sm:text-4xl font-bold text-[#373435]">Find a Doctor</h1>
+            <h1 className="text-3xl sm:text-4xl font-bold text-[#004448]">Find a Doctor</h1>
             <p className="text-sm text-[#666666] mt-2 max-w-2xl">
               Filter specialists by department, live OPD availability date, and shift timing to schedule your consultation directly.
             </p>
@@ -146,7 +146,7 @@ export const FindDoctorPage: React.FC = () => {
                 <select
                   value={selectedSpecialty}
                   onChange={(e) => setSelectedSpecialty(e.target.value)}
-                  className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm text-[#333333] bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                  className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm text-[#333333] bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                 >
                   {specialtyOptions.map((opt) => (
                     <option key={opt} value={opt}>
@@ -167,7 +167,7 @@ export const FindDoctorPage: React.FC = () => {
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
                     placeholder="e.g. Dr. Sharma, Angioplasty, Spine..."
-                    className="w-full border border-black/10 rounded-xl pl-10 pr-3 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                    className="w-full border border-black/10 rounded-xl pl-10 pr-3 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                   />
                 </div>
               </div>
@@ -182,7 +182,7 @@ export const FindDoctorPage: React.FC = () => {
                   onChange={(e) =>
                     setShiftFilter(e.target.value as 'Any Time' | SlotPeriod)
                   }
-                  className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm text-[#333333] bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                  className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm text-[#333333] bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                 >
                   <option value="Any Time">Any Time</option>
                   <option value="Morning">Morning</option>
@@ -209,8 +209,8 @@ export const FindDoctorPage: React.FC = () => {
                     onClick={() => setAvailabilityFilter(opt.id)}
                     className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-colors ${
                       availabilityFilter === opt.id
-                        ? 'bg-[#00aecd] text-white'
-                        : 'bg-[#f8fafb] border border-black/8 text-[#666666] hover:border-[#00aecd]'
+                        ? 'bg-[#006c28] text-white'
+                        : 'bg-[#f8fafb] border border-black/8 text-[#666666] hover:border-[#006c28]'
                     }`}
                   >
                     {opt.label}
@@ -223,7 +223,7 @@ export const FindDoctorPage: React.FC = () => {
                     min={todayStr}
                     value={customDate}
                     onChange={(e) => setCustomDate(e.target.value)}
-                    className="border border-black/10 rounded-full px-3 py-1 text-xs bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                    className="border border-black/10 rounded-full px-3 py-1 text-xs bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                   />
                 )}
               </div>
@@ -231,7 +231,7 @@ export const FindDoctorPage: React.FC = () => {
               <button
                 type="button"
                 onClick={resetFilters}
-                className="px-4 py-1.5 rounded-full bg-[#f1f1f1] hover:bg-[#e5e5e5] text-xs font-bold text-[#373435] transition-colors"
+                className="px-4 py-1.5 rounded-full bg-[#f1f1f1] hover:bg-[#e5e5e5] text-xs font-bold text-[#004448] transition-colors"
               >
                 Reset All
               </button>
@@ -247,7 +247,7 @@ export const FindDoctorPage: React.FC = () => {
 
         {filteredDoctors.length === 0 ? (
           <div className="bg-white rounded-3xl p-12 text-center border border-black/6">
-            <p className="text-base font-bold text-[#373435] mb-2">
+            <p className="text-base font-bold text-[#004448] mb-2">
               No matching specialists available for these filters
             </p>
             <p className="text-sm text-[#666666] mb-5">
@@ -256,7 +256,7 @@ export const FindDoctorPage: React.FC = () => {
             <button
               type="button"
               onClick={resetFilters}
-              className="px-6 py-2.5 rounded-full bg-[#00aecd] text-white text-xs font-bold uppercase"
+              className="px-6 py-2.5 rounded-full bg-[#006c28] text-white text-xs font-bold uppercase"
             >
               Show All Doctors
             </button>
@@ -278,7 +278,7 @@ export const FindDoctorPage: React.FC = () => {
                 <StaggerItem key={doc.id}>
                   <div className="h-full bg-white rounded-2xl overflow-hidden shadow-2xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-black/6 flex flex-col justify-between">
                     <div>
-                      <div className="doctor-amber-bg relative h-40 px-5 pt-5 flex items-end justify-between overflow-hidden">
+                      <div className="doctor-green-bg relative h-40 px-5 pt-5 flex items-end justify-between overflow-hidden">
                         <div className="text-white pb-4 z-10 max-w-[62%]">
                           <span className="inline-block px-2.5 py-0.5 rounded-full bg-black/20 text-[10px] font-bold uppercase tracking-wider mb-2">
                             {doc.experience} • ₹{doc.consultationFee}
@@ -300,8 +300,8 @@ export const FindDoctorPage: React.FC = () => {
                       <div className="p-5 space-y-2.5">
                         <div className="flex items-center justify-between gap-2">
                           {showLiveTodayBadge ? (
-                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#00aecd]/10 text-[#00aecd] text-[11px] font-bold">
-                              <span className="w-1.5 h-1.5 rounded-full bg-[#00aecd]" />
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#006c28]/10 text-[#006c28] text-[11px] font-bold">
+                              <span className="w-1.5 h-1.5 rounded-full bg-[#006c28]" />
                               {availabilityFilter === 'tomorrow'
                                 ? `Available Tomorrow • ${shiftOpenCount} left`
                                 : availabilityFilter === 'custom'
@@ -315,10 +315,10 @@ export const FindDoctorPage: React.FC = () => {
                           ) : null}
                         </div>
 
-                        <p className="text-xs font-bold text-[#00aecd] uppercase tracking-wide pt-0.5">
+                        <p className="text-xs font-bold text-[#006c28] uppercase tracking-wide pt-0.5">
                           {doc.specialty}
                         </p>
-                        <p className="text-sm font-semibold text-[#373435]">{doc.designation}</p>
+                        <p className="text-sm font-semibold text-[#004448]">{doc.designation}</p>
                         <p className="text-xs text-[#666666] flex items-center gap-1.5">
                           <Clock className="w-3.5 h-3.5 text-[#f1624b] shrink-0" />
                           <span>{doc.opdTiming}</span>
@@ -328,10 +328,10 @@ export const FindDoctorPage: React.FC = () => {
                           {doc.consultationModes.map((m) => (
                             <span
                               key={m}
-                              className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#f8fafb] border border-black/6 text-[10px] font-bold text-[#373435]"
+                              className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#f8fafb] border border-black/6 text-[10px] font-bold text-[#004448]"
                             >
                               {m === 'Video Consult' && (
-                                <Video className="w-3 h-3 text-[#00aecd]" />
+                                <Video className="w-3 h-3 text-[#006c28]" />
                               )}
                               {m}
                             </span>
@@ -344,13 +344,13 @@ export const FindDoctorPage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => setProfileDoctor(doc)}
-                        className="col-span-5 py-2.5 px-3 rounded-full border border-black/10 text-[#373435] text-xs font-bold hover:border-[#00aecd] hover:text-[#00aecd] transition-colors"
+                        className="col-span-5 py-2.5 px-3 rounded-full border border-black/10 text-[#004448] text-xs font-bold hover:border-[#006c28] hover:text-[#006c28] transition-colors"
                       >
                         Profile
                       </button>
                       <Link
                         to={`/book-an-appointment?doctor=${encodeURIComponent(doc.name)}&specialty=${encodeURIComponent(doc.specialty)}&date=${scheduleTargetDate}`}
-                        className="col-span-7 py-2.5 px-3 rounded-full bg-[#00aecd] text-white text-xs font-bold text-center hover:bg-[#0197b3] transition-colors"
+                        className="col-span-7 py-2.5 px-3 rounded-full bg-[#006c28] text-white text-xs font-bold text-center hover:bg-[#004448] transition-colors"
                       >
                         Schedule Appointment
                       </Link>
@@ -380,7 +380,7 @@ export const FindDoctorPage: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-3xl max-w-xl w-full shadow-2xl overflow-hidden"
             >
-              <div className="doctor-amber-bg text-white p-6 flex items-start justify-between">
+              <div className="doctor-green-bg text-white p-6 flex items-start justify-between">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-wider bg-black/20 px-3 py-0.5 rounded-full">
                     {profileDoctor.specialty}
@@ -406,13 +406,13 @@ export const FindDoctorPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-[#f8fafb] p-4 rounded-2xl border border-black/5 text-xs">
                   <div className="flex items-center gap-2">
-                    <Award className="w-4 h-4 text-[#00aecd]" />
+                    <Award className="w-4 h-4 text-[#006c28]" />
                     <span>
                       <strong>Experience:</strong> {profileDoctor.experience}
                     </span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Languages className="w-4 h-4 text-[#00aecd]" />
+                    <Languages className="w-4 h-4 text-[#006c28]" />
                     <span>
                       <strong>Languages:</strong> {profileDoctor.languages.join(', ')}
                     </span>
@@ -427,15 +427,15 @@ export const FindDoctorPage: React.FC = () => {
                 </div>
 
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#373435] mb-2 flex items-center gap-1.5">
-                    <Stethoscope className="w-4 h-4 text-[#00aecd]" />
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#004448] mb-2 flex items-center gap-1.5">
+                    <Stethoscope className="w-4 h-4 text-[#006c28]" />
                     Areas of Clinical Expertise
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {profileDoctor.expertise.map((item) => (
                       <span
                         key={item}
-                        className="px-3 py-1 rounded-full bg-[#00aecd]/10 text-[#00aecd] text-xs font-semibold"
+                        className="px-3 py-1 rounded-full bg-[#006c28]/10 text-[#006c28] text-xs font-semibold"
                       >
                         {item}
                       </span>
@@ -447,13 +447,13 @@ export const FindDoctorPage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setProfileDoctor(null)}
-                    className="px-5 py-2 rounded-full bg-[#f1f1f1] text-[#373435] text-xs font-bold"
+                    className="px-5 py-2 rounded-full bg-[#f1f1f1] text-[#004448] text-xs font-bold"
                   >
                     Close
                   </button>
                   <Link
                     to={`/book-an-appointment?doctor=${encodeURIComponent(profileDoctor.name)}&specialty=${encodeURIComponent(profileDoctor.specialty)}`}
-                    className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                    className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                   >
                     <CalendarCheck className="w-4 h-4" />
                     Schedule Appointment

@@ -19,13 +19,13 @@ export const SpecialtyDetailPage: React.FC = () => {
   if (!slug) {
     return (
       <div className="bg-[#f8fafb] min-h-screen pb-20">
-        <section className="bg-gradient-to-b from-[#f0f9fb] to-[#f8fafb] border-b border-black/5 py-12">
+        <section className="bg-gradient-to-b from-[#f4faf5] to-[#f8fafb] border-b border-black/5 py-12">
           <div className="max-w-[1240px] mx-auto px-4">
             <Reveal>
-              <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#00aecd] mb-2">
+              <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#006c28] mb-2">
                 Simran Hospital Clinical Departments
               </span>
-              <h1 className="text-3xl sm:text-4xl font-bold text-[#373435]">
+              <h1 className="text-3xl sm:text-4xl font-bold text-[#004448]">
                 Centres of Excellence &amp; Specialties
               </h1>
               <p className="text-sm text-[#666666] mt-2 max-w-2xl">
@@ -45,14 +45,14 @@ export const SpecialtyDetailPage: React.FC = () => {
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
-                      <div className="w-11 h-11 rounded-xl bg-[#00aecd]/10 text-[#00aecd] group-hover:bg-[#00aecd] group-hover:text-white transition-colors flex items-center justify-center">
+                      <div className="w-11 h-11 rounded-xl bg-[#006c28]/10 text-[#006c28] group-hover:bg-[#006c28] group-hover:text-white transition-colors flex items-center justify-center">
                         <SpecialtyIcon iconName={spec.iconName} className="w-5 h-5" />
                       </div>
                       <span className="text-[11px] font-bold text-[#868686]">
                         {spec.stats[0]?.value}
                       </span>
                     </div>
-                    <h2 className="text-sm font-bold text-[#373435] group-hover:text-[#00aecd] transition-colors mb-1.5">
+                    <h2 className="text-sm font-bold text-[#004448] group-hover:text-[#006c28] transition-colors mb-1.5">
                       {spec.title}
                     </h2>
                     <p className="text-xs text-[#666666] leading-relaxed line-clamp-2">
@@ -60,7 +60,7 @@ export const SpecialtyDetailPage: React.FC = () => {
                     </p>
                   </div>
 
-                  <div className="mt-5 pt-3 border-t border-black/5 flex items-center justify-between text-xs font-bold text-[#00aecd]">
+                  <div className="mt-5 pt-3 border-t border-black/5 flex items-center justify-between text-xs font-bold text-[#006c28]">
                     <span>View Details</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>
@@ -78,7 +78,7 @@ export const SpecialtyDetailPage: React.FC = () => {
 
   return (
     <div className="bg-[#f8fafb] min-h-screen pb-20">
-      <section className="bg-gradient-to-r from-[#083b54] via-[#0d5d7a] to-[#00aecd] text-white py-14">
+      <section className="bg-gradient-to-r from-[#004448] via-[#006c28] to-[#006c28] text-white py-14">
         <div className="max-w-[1240px] mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-8">
             <div className="flex items-center gap-2 text-xs text-white/80 mb-3">
@@ -104,7 +104,7 @@ export const SpecialtyDetailPage: React.FC = () => {
               </Link>
               <Link
                 to={`/find-a-doctor?specialty=${encodeURIComponent(specialty.title)}`}
-                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-white/15 hover:bg-white hover:text-[#373435] border border-white/40 text-white text-xs font-bold uppercase tracking-wide transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-white/15 hover:bg-white hover:text-[#004448] border border-white/40 text-white text-xs font-bold uppercase tracking-wide transition-colors"
               >
                 <Stethoscope className="w-4 h-4" />
                 Meet Specialists
@@ -130,17 +130,17 @@ export const SpecialtyDetailPage: React.FC = () => {
         <div className="lg:col-span-8 space-y-6">
           <Reveal>
             <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-2xs border border-black/6">
-              <h2 className="text-xl font-bold text-[#373435] mb-3">Clinical Overview</h2>
+              <h2 className="text-xl font-bold text-[#004448] mb-3">Clinical Overview</h2>
               <p className="text-sm text-[#555555] leading-relaxed mb-6">{specialty.description}</p>
 
-              <h3 className="text-base font-bold text-[#373435] mb-3">Key Department Highlights</h3>
+              <h3 className="text-base font-bold text-[#004448] mb-3">Key Department Highlights</h3>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {specialty.highlights.map((h) => (
                   <li
                     key={h}
                     className="flex items-start gap-2.5 text-xs sm:text-sm text-[#555555] bg-[#f8fafb] p-3.5 rounded-2xl border border-black/5"
                   >
-                    <CheckCircle2 className="w-4 h-4 text-[#00aecd] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#006c28] shrink-0 mt-0.5" />
                     <span>{h}</span>
                   </li>
                 ))}
@@ -151,14 +151,14 @@ export const SpecialtyDetailPage: React.FC = () => {
           <Reveal delay={0.08}>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-3xl p-6 shadow-2xs border border-black/6">
-                <h3 className="text-base font-bold text-[#373435] mb-3 flex items-center gap-2">
-                  <Stethoscope className="w-5 h-5 text-[#00aecd]" />
+                <h3 className="text-base font-bold text-[#004448] mb-3 flex items-center gap-2">
+                  <Stethoscope className="w-5 h-5 text-[#006c28]" />
                   Treatments &amp; Procedures
                 </h3>
                 <ul className="space-y-2.5 text-xs sm:text-sm text-[#555555]">
                   {specialty.procedures.map((proc) => (
                     <li key={proc} className="flex items-start gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#00aecd] mt-2 shrink-0" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#006c28] mt-2 shrink-0" />
                       <span>{proc}</span>
                     </li>
                   ))}
@@ -166,7 +166,7 @@ export const SpecialtyDetailPage: React.FC = () => {
               </div>
 
               <div className="bg-white rounded-3xl p-6 shadow-2xs border border-black/6">
-                <h3 className="text-base font-bold text-[#373435] mb-3 flex items-center gap-2">
+                <h3 className="text-base font-bold text-[#004448] mb-3 flex items-center gap-2">
                   <Cpu className="w-5 h-5 text-[#f1624b]" />
                   Technology &amp; Infrastructure
                 </h3>
@@ -185,7 +185,7 @@ export const SpecialtyDetailPage: React.FC = () => {
           {deptDoctors.length > 0 && (
             <Reveal delay={0.12}>
               <div className="bg-white rounded-3xl p-6 shadow-2xs border border-black/6">
-                <h3 className="text-lg font-bold text-[#373435] mb-4">
+                <h3 className="text-lg font-bold text-[#004448] mb-4">
                   Specialists in {specialty.shortTitle}
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -194,12 +194,12 @@ export const SpecialtyDetailPage: React.FC = () => {
                       key={doc.id}
                       className="border border-black/6 rounded-2xl p-4 flex items-center gap-4 bg-[#f8fafb]"
                     >
-                      <div className="w-14 h-14 rounded-2xl doctor-amber-bg text-white flex items-center justify-center shrink-0">
+                      <div className="w-14 h-14 rounded-2xl doctor-green-bg text-white flex items-center justify-center shrink-0">
                         <UserRound className="w-7 h-7" />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <h4 className="text-sm font-bold text-[#373435] truncate">{doc.name}</h4>
-                        <p className="text-xs text-[#00aecd] font-semibold truncate">
+                        <h4 className="text-sm font-bold text-[#004448] truncate">{doc.name}</h4>
+                        <p className="text-xs text-[#006c28] font-semibold truncate">
                           {doc.qualification}
                         </p>
                         <p className="text-[11px] text-[#666666] mt-0.5">{doc.opdTiming}</p>
@@ -220,7 +220,7 @@ export const SpecialtyDetailPage: React.FC = () => {
 
         <aside className="lg:col-span-4 space-y-5">
           <div className="bg-white rounded-3xl p-5 shadow-2xs border border-black/6">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-[#373435] pb-3 mb-3 border-b border-black/6">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-[#004448] pb-3 mb-3 border-b border-black/6">
               All Centres &amp; Specialties
             </h3>
             <ul className="space-y-1 max-h-[420px] overflow-y-auto pr-1">
@@ -230,8 +230,8 @@ export const SpecialtyDetailPage: React.FC = () => {
                     to={`/centres-of-excellence/${item.slug}`}
                     className={`block px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors ${
                       item.slug === specialty.slug
-                        ? 'bg-[#00aecd] text-white'
-                        : 'text-[#555555] hover:bg-[#f1f1f1] hover:text-[#00aecd]'
+                        ? 'bg-[#006c28] text-white'
+                        : 'text-[#555555] hover:bg-[#f1f1f1] hover:text-[#006c28]'
                     }`}
                   >
                     {item.title}
@@ -241,14 +241,14 @@ export const SpecialtyDetailPage: React.FC = () => {
             </ul>
           </div>
 
-          <div className="bg-[#00aecd] text-white rounded-3xl p-6 shadow-sm space-y-3">
+          <div className="bg-[#006c28] text-white rounded-3xl p-6 shadow-sm space-y-3">
             <h4 className="text-base font-bold">Need Clinical Guidance?</h4>
             <p className="text-xs text-white/90 leading-relaxed">
               Unsure which specialist or test you need? Talk to a Simran Hospital care coordinator.
             </p>
             <Link
               to="/contact-us?tab=expert"
-              className="inline-block px-5 py-2 rounded-full bg-white text-[#00aecd] text-xs font-bold uppercase"
+              className="inline-block px-5 py-2 rounded-full bg-white text-[#006c28] text-xs font-bold uppercase"
             >
               Ask an Expert
             </Link>

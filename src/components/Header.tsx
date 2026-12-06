@@ -191,17 +191,17 @@ export const Header: React.FC = () => {
               </a>
               <a
                 href="mailto:info@simranhospital.com"
-                className="hidden sm:inline-flex items-center gap-1.5 hover:text-[#00aecd] transition-colors"
+                className="hidden sm:inline-flex items-center gap-1.5 hover:text-[#006c28] transition-colors"
               >
-                <Mail className="w-3 h-3 text-[#00aecd]" />
+                <Mail className="w-3 h-3 text-[#006c28]" />
                 info@simranhospital.com
               </a>
             </div>
             <div className="flex items-center gap-4">
-              <Link to="/health-lab-packages" className="hidden md:inline hover:text-[#00aecd] transition-colors">
+              <Link to="/health-lab-packages" className="hidden md:inline hover:text-[#006c28] transition-colors">
                 Health Packages
               </Link>
-              <Link to="/careers" className="hover:text-[#00aecd] transition-colors">
+              <Link to="/careers" className="hover:text-[#006c28] transition-colors">
                 Careers
               </Link>
             </div>
@@ -225,7 +225,7 @@ export const Header: React.FC = () => {
             </Link>
 
             {/* Center: 6 Clean Top-Level Nav Links */}
-            <nav className="hidden lg:flex items-center gap-1 text-[13px] font-semibold text-[#373435]">
+            <nav className="hidden lg:flex items-center gap-1 text-[13px] font-semibold text-[#004448]">
               {/* About */}
               <div
                 className="relative"
@@ -234,7 +234,7 @@ export const Header: React.FC = () => {
               >
                 <Link
                   to="/overview"
-                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#00aecd] transition-colors"
+                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#006c28] transition-colors"
                 >
                   About <ChevronDown className="w-3.5 h-3.5 opacity-70" />
                 </Link>
@@ -252,7 +252,7 @@ export const Header: React.FC = () => {
                           <Link
                             key={item.label}
                             to={item.to}
-                            className="block px-3.5 py-2 rounded-xl text-xs font-semibold text-[#373435] hover:bg-[#00aecd]/8 hover:text-[#00aecd] transition-colors"
+                            className="block px-3.5 py-2 rounded-xl text-xs font-semibold text-[#004448] hover:bg-[#006c28]/8 hover:text-[#006c28] transition-colors"
                           >
                             {item.label}
                           </Link>
@@ -271,7 +271,7 @@ export const Header: React.FC = () => {
               >
                 <Link
                   to="/centres-of-excellence"
-                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#00aecd] transition-colors"
+                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#006c28] transition-colors"
                 >
                   Centres <ChevronDown className="w-3.5 h-3.5 opacity-70" />
                 </Link>
@@ -294,7 +294,7 @@ export const Header: React.FC = () => {
                               <Link
                                 key={c.slug}
                                 to={`/centres-of-excellence/${c.slug}`}
-                                className="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-[#373435] hover:bg-[#00aecd]/8 hover:text-[#00aecd] transition-colors truncate"
+                                className="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-[#004448] hover:bg-[#006c28]/8 hover:text-[#006c28] transition-colors truncate"
                               >
                                 {c.shortTitle}
                               </Link>
@@ -311,7 +311,7 @@ export const Header: React.FC = () => {
                                 <Link
                                   key={s.slug}
                                   to={`/centres-of-excellence/${s.slug}`}
-                                  className="block px-2 py-1.5 rounded-lg text-xs font-semibold text-[#373435] hover:bg-[#00aecd]/8 hover:text-[#00aecd] transition-colors"
+                                  className="block px-2 py-1.5 rounded-lg text-xs font-semibold text-[#004448] hover:bg-[#006c28]/8 hover:text-[#006c28] transition-colors"
                                 >
                                   {s.shortTitle}
                                 </Link>
@@ -320,7 +320,7 @@ export const Header: React.FC = () => {
                           </div>
                           <Link
                             to="/centres-of-excellence"
-                            className="mt-3 inline-flex items-center gap-1 px-2 text-xs font-bold text-[#00aecd] hover:underline"
+                            className="mt-3 inline-flex items-center gap-1 px-2 text-xs font-bold text-[#006c28] hover:underline"
                           >
                             View All 16 <ArrowRight className="w-3.5 h-3.5" />
                           </Link>
@@ -334,7 +334,7 @@ export const Header: React.FC = () => {
               {/* Doctors */}
               <Link
                 to="/find-a-doctor"
-                className="px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#00aecd] transition-colors"
+                className="px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#006c28] transition-colors"
               >
                 Doctors
               </Link>
@@ -342,7 +342,7 @@ export const Header: React.FC = () => {
               {/* Packages */}
               <Link
                 to="/health-lab-packages"
-                className="px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#00aecd] transition-colors"
+                className="px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#006c28] transition-colors"
               >
                 Packages
               </Link>
@@ -355,7 +355,7 @@ export const Header: React.FC = () => {
               >
                 <Link
                   to="/news-and-media"
-                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#00aecd] transition-colors"
+                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#006c28] transition-colors"
                 >
                   Updates <ChevronDown className="w-3.5 h-3.5 opacity-70" />
                 </Link>
@@ -373,7 +373,7 @@ export const Header: React.FC = () => {
                           <Link
                             key={item.label}
                             to={item.to}
-                            className="block px-3.5 py-2 rounded-xl text-xs font-semibold text-[#373435] hover:bg-[#00aecd]/8 hover:text-[#00aecd] transition-colors"
+                            className="block px-3.5 py-2 rounded-xl text-xs font-semibold text-[#004448] hover:bg-[#006c28]/8 hover:text-[#006c28] transition-colors"
                           >
                             {item.label}
                           </Link>
@@ -392,7 +392,7 @@ export const Header: React.FC = () => {
               >
                 <Link
                   to="/contact-us"
-                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#00aecd] transition-colors"
+                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full hover:bg-[#f1f1f1] hover:text-[#006c28] transition-colors"
                 >
                   Contact <ChevronDown className="w-3.5 h-3.5 opacity-70" />
                 </Link>
@@ -410,7 +410,7 @@ export const Header: React.FC = () => {
                           <Link
                             key={item.label}
                             to={item.to}
-                            className="block px-3.5 py-2 rounded-xl text-xs font-semibold text-[#373435] hover:bg-[#00aecd]/8 hover:text-[#00aecd] transition-colors"
+                            className="block px-3.5 py-2 rounded-xl text-xs font-semibold text-[#004448] hover:bg-[#006c28]/8 hover:text-[#006c28] transition-colors"
                           >
                             {item.label}
                           </Link>
@@ -429,21 +429,21 @@ export const Header: React.FC = () => {
                 onClick={() => setSearchModalOpen(true)}
                 aria-label="Search doctors, specialties, or packages"
                 title="Search (Ctrl+K)"
-                className="w-9 h-9 rounded-full border border-black/10 text-[#373435] hover:border-[#00aecd] hover:text-[#00aecd] flex items-center justify-center transition-colors"
+                className="w-9 h-9 rounded-full border border-black/10 text-[#004448] hover:border-[#006c28] hover:text-[#006c28] flex items-center justify-center transition-colors"
               >
                 <Search className="w-4 h-4" />
               </button>
 
               <Link
                 to="/find-a-doctor"
-                className="px-3.5 py-2 rounded-full text-xs font-bold text-[#373435] hover:bg-[#f1f1f1] hover:text-[#00aecd] transition-colors"
+                className="px-3.5 py-2 rounded-full text-xs font-bold text-[#004448] hover:bg-[#f1f1f1] hover:text-[#006c28] transition-colors"
               >
                 Find a Doctor
               </Link>
 
               <Link
                 to="/book-an-appointment"
-                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#00aecd] hover:bg-[#0197b3] text-white text-xs font-bold tracking-wide shadow-[0_6px_18px_rgba(0,174,205,0.28)] hover:shadow-[0_8px_22px_rgba(0,174,205,0.38)] transition-all"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#006c28] hover:bg-[#004448] text-white text-xs font-bold tracking-wide shadow-[0_6px_18px_rgba(0,108,40,0.28)] hover:shadow-[0_8px_22px_rgba(0,108,40,0.38)] transition-all"
               >
                 <CalendarCheck className="w-3.5 h-3.5" />
                 Book Appointment
@@ -456,20 +456,20 @@ export const Header: React.FC = () => {
                 type="button"
                 onClick={() => setSearchModalOpen(true)}
                 aria-label="Open search"
-                className="p-2 rounded-full border border-black/10 text-[#373435]"
+                className="p-2 rounded-full border border-black/10 text-[#004448]"
               >
                 <Search className="w-4 h-4" />
               </button>
               <Link
                 to="/book-an-appointment"
-                className="px-3.5 py-1.5 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                className="px-3.5 py-1.5 rounded-full bg-[#006c28] text-white text-xs font-bold"
               >
                 Book
               </Link>
               <button
                 type="button"
                 onClick={() => setMobileOpen(true)}
-                className="p-2 rounded-full border border-black/10 text-[#373435]"
+                className="p-2 rounded-full border border-black/10 text-[#004448]"
                 aria-label="Open menu"
               >
                 <Menu className="w-5 h-5" />
@@ -499,7 +499,7 @@ export const Header: React.FC = () => {
               className="w-full max-w-xl bg-white rounded-2xl shadow-2xl border border-black/8 overflow-hidden"
             >
               <div className="flex items-center gap-3 px-4 py-3.5 border-b border-black/6">
-                <Search className="w-5 h-5 text-[#00aecd] shrink-0" />
+                <Search className="w-5 h-5 text-[#006c28] shrink-0" />
                 <input
                   ref={searchInputRef}
                   type="text"
@@ -511,12 +511,12 @@ export const Header: React.FC = () => {
                     }
                   }}
                   placeholder="Search doctors, centres, treatments, or lab packages..."
-                  className="flex-1 text-sm text-[#373435] placeholder-[#868686] focus:outline-none"
+                  className="flex-1 text-sm text-[#004448] placeholder-[#868686] focus:outline-none"
                 />
                 <button
                   type="button"
                   onClick={() => setSearchModalOpen(false)}
-                  className="px-2 py-1 rounded-md bg-[#f1f1f1] text-[11px] font-bold text-[#666666] hover:text-[#373435]"
+                  className="px-2 py-1 rounded-md bg-[#f1f1f1] text-[11px] font-bold text-[#666666] hover:text-[#004448]"
                 >
                   ESC
                 </button>
@@ -539,12 +539,12 @@ export const Header: React.FC = () => {
                         className="w-full text-left px-3 py-2.5 rounded-xl hover:bg-[#f1f1f1] flex items-center justify-between gap-3 transition-colors group"
                       >
                         <div className="min-w-0">
-                          <p className="text-sm font-bold text-[#373435] group-hover:text-[#00aecd] truncate">
+                          <p className="text-sm font-bold text-[#004448] group-hover:text-[#006c28] truncate">
                             {item.title}
                           </p>
                           <p className="text-xs text-[#666666] truncate">{item.subtitle}</p>
                         </div>
-                        <span className="shrink-0 px-2.5 py-0.5 rounded-full bg-[#00aecd]/10 text-[#00aecd] text-[10px] font-bold uppercase">
+                        <span className="shrink-0 px-2.5 py-0.5 rounded-full bg-[#006c28]/10 text-[#006c28] text-[10px] font-bold uppercase">
                           {item.type}
                         </span>
                       </button>
@@ -560,7 +560,7 @@ export const Header: React.FC = () => {
                           `/find-a-doctor?q=${encodeURIComponent(searchQuery.trim())}`
                         )
                       }
-                      className="text-[#00aecd] font-bold hover:underline"
+                      className="text-[#006c28] font-bold hover:underline"
                     >
                       Search in Doctor Directory
                     </button>
@@ -570,7 +570,7 @@ export const Header: React.FC = () => {
 
               <div className="px-4 py-2.5 bg-[#f8fafb] border-t border-black/5 flex items-center justify-between text-[11px] text-[#868686]">
                 <span className="inline-flex items-center gap-1">
-                  <Sparkles className="w-3.5 h-3.5 text-[#00aecd]" />
+                  <Sparkles className="w-3.5 h-3.5 text-[#006c28]" />
                   Simran Quick Finder
                 </span>
                 <span>Press Enter to open top result</span>
@@ -606,7 +606,7 @@ export const Header: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setMobileOpen(false)}
-                  className="p-1.5 rounded-full bg-[#f1f1f1] text-[#373435]"
+                  className="p-1.5 rounded-full bg-[#f1f1f1] text-[#004448]"
                   aria-label="Close menu"
                 >
                   <X className="w-5 h-5" />
@@ -617,22 +617,22 @@ export const Header: React.FC = () => {
                 <Link
                   to="/find-a-doctor"
                   onClick={() => setMobileOpen(false)}
-                  className="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-white border border-black/8 text-[#373435] text-xs font-bold"
+                  className="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-white border border-black/8 text-[#004448] text-xs font-bold"
                 >
-                  <Stethoscope className="w-3.5 h-3.5 text-[#00aecd]" />
+                  <Stethoscope className="w-3.5 h-3.5 text-[#006c28]" />
                   Find Doctor
                 </Link>
                 <Link
                   to="/health-lab-packages"
                   onClick={() => setMobileOpen(false)}
-                  className="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-[#00aecd] text-white text-xs font-bold"
+                  className="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-[#006c28] text-white text-xs font-bold"
                 >
                   <FlaskConical className="w-3.5 h-3.5" />
                   Packages
                 </Link>
               </div>
 
-              <div className="flex-1 divide-y divide-black/5 text-sm font-semibold text-[#373435]">
+              <div className="flex-1 divide-y divide-black/5 text-sm font-semibold text-[#004448]">
                 <Link
                   to="/"
                   onClick={() => setMobileOpen(false)}
@@ -665,7 +665,7 @@ export const Header: React.FC = () => {
                       <span>{sec.label}</span>
                       <ChevronDown
                         className={`w-4 h-4 transition-transform ${
-                          mobileAccordion === sec.key ? 'rotate-180 text-[#00aecd]' : ''
+                          mobileAccordion === sec.key ? 'rotate-180 text-[#006c28]' : ''
                         }`}
                       />
                     </button>
@@ -676,7 +676,7 @@ export const Header: React.FC = () => {
                             key={sub.label}
                             to={sub.to}
                             onClick={() => setMobileOpen(false)}
-                            className="block py-2 text-xs font-medium text-[#666666] hover:text-[#00aecd]"
+                            className="block py-2 text-xs font-medium text-[#666666] hover:text-[#006c28]"
                           >
                             {sub.label}
                           </Link>
@@ -698,7 +698,7 @@ export const Header: React.FC = () => {
                 <Link
                   to="/book-an-appointment"
                   onClick={() => setMobileOpen(false)}
-                  className="block w-full py-2.5 rounded-full bg-[#00aecd] text-white text-center text-xs font-bold"
+                  className="block w-full py-2.5 rounded-full bg-[#006c28] text-white text-center text-xs font-bold"
                 >
                   Book Appointment
                 </Link>

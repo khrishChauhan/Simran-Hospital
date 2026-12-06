@@ -151,7 +151,7 @@ export const FloatingWidgets: React.FC = () => {
             transition={{ type: 'spring', stiffness: 320, damping: 26 }}
             className="w-80 sm:w-88 bg-white rounded-2xl shadow-2xl border border-black/8 overflow-hidden flex flex-col"
           >
-            <div className="bg-[#00aecd] text-white px-4 py-3.5 flex items-center justify-between">
+            <div className="bg-[#006c28] text-white px-4 py-3.5 flex items-center justify-between">
               <div>
                 <p className="text-sm font-bold">Simran Help Desk</p>
                 <p className="text-[11px] text-white/85">24x7 Patient Care Assistant</p>
@@ -175,7 +175,7 @@ export const FloatingWidgets: React.FC = () => {
                   <div
                     className={`px-3.5 py-2 rounded-2xl max-w-[85%] leading-relaxed ${
                       msg.sender === 'user'
-                        ? 'bg-[#00aecd] text-white rounded-br-sm'
+                        ? 'bg-[#006c28] text-white rounded-br-sm'
                         : 'bg-white border border-black/6 text-[#333333] rounded-bl-sm shadow-2xs'
                     }`}
                   >
@@ -201,21 +201,21 @@ export const FloatingWidgets: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleQuickReply('appointment')}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#f1f1f1] hover:bg-[#00aecd] hover:text-white text-[11px] font-semibold transition-colors"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#f1f1f1] hover:bg-[#006c28] hover:text-white text-[11px] font-semibold transition-colors"
               >
                 <CalendarCheck className="w-3 h-3" /> Appointment
               </button>
               <button
                 type="button"
                 onClick={() => handleQuickReply('doctor')}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#f1f1f1] hover:bg-[#00aecd] hover:text-white text-[11px] font-semibold transition-colors"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#f1f1f1] hover:bg-[#006c28] hover:text-white text-[11px] font-semibold transition-colors"
               >
                 <UserSearch className="w-3 h-3" /> Find a Doctor
               </button>
               <button
                 type="button"
                 onClick={() => handleQuickReply('packages')}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#f1f1f1] hover:bg-[#00aecd] hover:text-white text-[11px] font-semibold transition-colors"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#f1f1f1] hover:bg-[#006c28] hover:text-white text-[11px] font-semibold transition-colors"
               >
                 <FlaskConical className="w-3 h-3" /> Packages
               </button>
@@ -237,11 +237,11 @@ export const FloatingWidgets: React.FC = () => {
                 value={chatInput}
                 onChange={(e) => setChatInput(e.target.value)}
                 placeholder="Ask a question..."
-                className="flex-1 text-xs px-3 py-2 rounded-full bg-[#f8fafb] border border-black/8 focus:outline-none focus:border-[#00aecd]"
+                className="flex-1 text-xs px-3 py-2 rounded-full bg-[#f8fafb] border border-black/8 focus:outline-none focus:border-[#006c28]"
               />
               <button
                 type="submit"
-                className="p-2 rounded-full bg-[#00aecd] text-white hover:bg-[#0197b3] transition-colors"
+                className="p-2 rounded-full bg-[#006c28] text-white hover:bg-[#004448] transition-colors"
                 aria-label="Send message"
               >
                 <Send className="w-3.5 h-3.5" />
@@ -279,7 +279,7 @@ export const FloatingWidgets: React.FC = () => {
                   cy="22"
                   r={radius}
                   fill="none"
-                  stroke="#00aecd"
+                  stroke="#006c28"
                   strokeWidth="2.5"
                   strokeDasharray={circumference}
                   strokeDashoffset={dashOffset}
@@ -296,7 +296,7 @@ export const FloatingWidgets: React.FC = () => {
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.97 }}
           onClick={() => setChatOpen((prev) => !prev)}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#00aecd] text-white text-xs font-bold shadow-[0_8px_24px_rgba(0,174,205,0.35)] hover:bg-[#0197b3] transition-colors"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#006c28] text-white text-xs font-bold shadow-[0_8px_24px_rgba(0,108,40,0.35)] hover:bg-[#004448] transition-colors"
         >
           <MessageCircle className="w-4 h-4" />
           <span>Simran Help Desk</span>

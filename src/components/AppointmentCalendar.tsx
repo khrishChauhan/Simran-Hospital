@@ -112,9 +112,9 @@ export const AppointmentCalendar: React.FC<AppointmentCalendarProps> = ({
       {/* Month Header */}
       <div className="flex items-center justify-between mb-4">
         <div>
-          <h3 className="text-sm sm:text-base font-bold text-[#373435]">{monthLabel}</h3>
+          <h3 className="text-sm sm:text-base font-bold text-[#004448]">{monthLabel}</h3>
           <p className="text-[11px] text-[#868686]">
-            Showing OPD availability for <strong className="text-[#373435]">{doctor.name}</strong>
+            Showing OPD availability for <strong className="text-[#004448]">{doctor.name}</strong>
           </p>
         </div>
 
@@ -124,7 +124,7 @@ export const AppointmentCalendar: React.FC<AppointmentCalendarProps> = ({
             onClick={handlePrevMonth}
             disabled={isAtCurrentMonth}
             aria-label="Previous month"
-            className="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center text-[#373435] hover:border-[#00aecd] hover:text-[#00aecd] disabled:opacity-35 disabled:pointer-events-none transition-colors"
+            className="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center text-[#004448] hover:border-[#006c28] hover:text-[#006c28] disabled:opacity-35 disabled:pointer-events-none transition-colors"
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
@@ -132,7 +132,7 @@ export const AppointmentCalendar: React.FC<AppointmentCalendarProps> = ({
             type="button"
             onClick={handleNextMonth}
             aria-label="Next month"
-            className="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center text-[#373435] hover:border-[#00aecd] hover:text-[#00aecd] transition-colors"
+            className="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center text-[#004448] hover:border-[#006c28] hover:text-[#006c28] transition-colors"
           >
             <ChevronRight className="w-4 h-4" />
           </button>
@@ -184,9 +184,9 @@ export const AppointmentCalendar: React.FC<AppointmentCalendarProps> = ({
                   cell.isPast
                     ? 'text-[#cccccc] cursor-not-allowed'
                     : isSelected
-                    ? 'bg-[#00aecd] text-white shadow-sm'
+                    ? 'bg-[#006c28] text-white shadow-sm'
                     : hasSlots
-                    ? 'bg-[#00aecd]/8 text-[#373435] hover:bg-[#00aecd]/18 border border-[#00aecd]/20'
+                    ? 'bg-[#006c28]/8 text-[#004448] hover:bg-[#006c28]/18 border border-[#006c28]/20'
                     : 'bg-[#f8fafb] text-[#999999] hover:bg-[#f1f1f1] line-through decoration-[#cccccc]'
                 }`}
               >
@@ -194,7 +194,7 @@ export const AppointmentCalendar: React.FC<AppointmentCalendarProps> = ({
                 {!cell.isPast && hasSlots && (
                   <span
                     className={`w-1.5 h-1.5 rounded-full mt-0.5 ${
-                      isSelected ? 'bg-white' : 'bg-[#00aecd]'
+                      isSelected ? 'bg-white' : 'bg-[#006c28]'
                     }`}
                   />
                 )}
@@ -214,7 +214,7 @@ export const AppointmentCalendar: React.FC<AppointmentCalendarProps> = ({
       <div className="mt-4 pt-3 border-t border-black/5 flex flex-wrap items-center justify-between gap-3 text-[11px] text-[#666666]">
         <div className="flex flex-wrap items-center gap-4">
           <span className="inline-flex items-center gap-1.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#00aecd]" />
+            <span className="w-2.5 h-2.5 rounded-full bg-[#006c28]" />
             Selected / OPD Open
           </span>
           <span className="inline-flex items-center gap-1.5">

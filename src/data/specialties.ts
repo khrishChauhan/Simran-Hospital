@@ -43,7 +43,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['4D Obstetric Ultrasound', 'CTG Fetal Monitors', 'HD Laparoscopy Tower'],
     iconName: 'Baby',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'mother',
     stats: [
       { label: 'Safe Deliveries', value: '8,500+' },
@@ -109,7 +109,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Digital OPG & RVG X-Ray', 'Intraoral 3D Scanner', 'Class-B Vacuum Autoclave'],
     iconName: 'Smile',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'dental',
     stats: [
       { label: 'Dental Chairs', value: '6' },
@@ -142,7 +142,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Karl Storz 4K Endoscopy', 'Carl Zeiss Operating Microscope', 'Sound-Treated Audiology Booth'],
     iconName: 'Ear',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'ent',
     stats: [
       { label: 'ENT Surgeries/Yr', value: '1,400+' },
@@ -208,7 +208,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['4K Laparoscopic Vision System', 'Harmonic Scalpel & Ligasure', '1440nm Diode Surgical Laser'],
     iconName: 'Scissors',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'surgery',
     stats: [
       { label: 'Modular OTs', value: '8' },
@@ -241,7 +241,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['3-Tesla Wide-Bore MRI', '128-Slice CT Scanner', 'Digital Flat-Panel X-Ray & DEXA'],
     iconName: 'ScanLine',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'imaging',
     stats: [
       { label: 'Scans Annually', value: '45,000+' },
@@ -274,7 +274,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['C-Arm Image Intensifier', 'Stryker Arthroscopy Tower', 'Laminar-Flow Ortho OT'],
     iconName: 'Bone',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'ortho',
     stats: [
       { label: 'Joint Replacements', value: '4,200+' },
@@ -340,7 +340,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Olympus Narrow-Band Imaging Endoscopes', 'FibroScan Touch', 'Endoscopic Electrocautery Unit'],
     iconName: 'Stethoscope',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'gastro',
     stats: [
       { label: 'Endoscopies/Yr', value: '6,800+' },
@@ -373,7 +373,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Ambulatory BP Monitors', 'CGM Sensors', '24x7 NABL-Aligned Central Lab'],
     iconName: 'ClipboardPlus',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'medicine',
     stats: [
       { label: 'OPD Consults/Yr', value: '50,000+' },
@@ -406,7 +406,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Giraffe Infant Warmers', 'Neonatal High-Frequency Ventilators', 'LED Phototherapy Units'],
     iconName: 'HeartHandshake',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'mother',
     stats: [
       { label: 'NICU Level', value: 'Level III' },
@@ -439,7 +439,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Carl Zeiss OPMI Pentero Microscope', 'Neuro-Navigation & CUSA', 'Intraoperative Neuromonitoring'],
     iconName: 'Brain',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'neuro',
     stats: [
       { label: 'Neuro Surgeries', value: '2,600+' },
@@ -472,7 +472,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['100W Holmium Laser System', 'Fresenius Dialysis Machines', 'Urodynamics & Digital Cystoscope'],
     iconName: 'Droplets',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'renal',
     stats: [
       { label: 'Dialysis Stations', value: '20' },
@@ -505,7 +505,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Olympus Video Bronchoscope', 'Body Plethysmography PFT', 'Multi-Channel Sleep Study Lab'],
     iconName: 'Wind',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'respiratory',
     stats: [
       { label: 'Bronchoscopies', value: '1,900+' },
@@ -538,7 +538,7 @@ export const SPECIALTIES: SpecialtyItem[] = [
     ],
     equipment: ['Drager Primus Workstations', 'BIS Depth-of-Anaesthesia Monitors', 'Sonosite Nerve Block Ultrasound'],
     iconName: 'Syringe',
-    accentColor: '#00aecd',
+    accentColor: '#006c28',
     visualTheme: 'critical',
     stats: [
       { label: 'Safe Surgeries/Yr', value: '9,000+' },

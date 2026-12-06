@@ -24,19 +24,19 @@ const THEME_CONFIG: Record<
   { gradient: string; accent: string; badge: string; photo?: string }
 > = {
   cardiac: {
-    gradient: 'from-[#083b54] via-[#0d5d7a] to-[#00aecd]',
+    gradient: 'from-[#004448] via-[#006c28] to-[#006c28]',
     accent: '#f1624b',
     badge: '24x7 Cath Lab',
     photo: '/images/cardiac-icu.jpg',
   },
   surgery: {
-    gradient: 'from-[#0a4b63] via-[#137491] to-[#21b8d3]',
+    gradient: 'from-[#004448] via-[#137491] to-[#28b800]',
     accent: '#ffffff',
     badge: 'Modular OTs',
     photo: '/images/modular-ot.jpg',
   },
   imaging: {
-    gradient: 'from-[#103b57] via-[#176585] to-[#31bcd6]',
+    gradient: 'from-[#103b57] via-[#176585] to-[#40a404]',
     accent: '#ffffff',
     badge: '3T MRI & 128-CT',
     photo: '/images/imaging-mri.jpg',
@@ -47,7 +47,7 @@ const THEME_CONFIG: Record<
     badge: 'Joint & Spine',
   },
   critical: {
-    gradient: 'from-[#0b3a4f] via-[#116480] to-[#00aecd]',
+    gradient: 'from-[#0b3a4f] via-[#116480] to-[#006c28]',
     accent: '#f1624b',
     badge: '85+ ICU Beds',
     photo: '/images/cardiac-icu.jpg',
@@ -58,7 +58,7 @@ const THEME_CONFIG: Record<
     badge: 'Endoscopy & ERCP',
   },
   medicine: {
-    gradient: 'from-[#0e4964] via-[#167391] to-[#31bcd6]',
+    gradient: 'from-[#0e4964] via-[#167391] to-[#40a404]',
     accent: '#ffffff',
     badge: 'Preventive Care',
   },
@@ -68,7 +68,7 @@ const THEME_CONFIG: Record<
     badge: 'Level III NICU',
   },
   neuro: {
-    gradient: 'from-[#093852] via-[#135c7d] to-[#00aecd]',
+    gradient: 'from-[#093852] via-[#135c7d] to-[#006c28]',
     accent: '#ffffff',
     badge: 'Brain & Spine',
   },
@@ -78,7 +78,7 @@ const THEME_CONFIG: Record<
     badge: 'Laser & Dialysis',
   },
   respiratory: {
-    gradient: 'from-[#0d4d63] via-[#1b7a96] to-[#31bcd6]',
+    gradient: 'from-[#0d4d63] via-[#1b7a96] to-[#40a404]',
     accent: '#ffffff',
     badge: 'Sleep & Chest Lab',
   },

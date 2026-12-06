@@ -23,7 +23,7 @@ export const Footer: React.FC = () => {
   return (
     <footer className="bg-white border-t border-black/6">
       {/* Slim Signature Cyan Contact Strip */}
-      <div className="footer-cyan-strip text-white py-4">
+      <div className="footer-green-strip text-white py-4">
         <div className="max-w-[1240px] mx-auto px-4 flex flex-wrap items-center justify-center gap-5 md:gap-10 text-xs sm:text-sm font-semibold">
           <a
             href="tel:+919800000000"
@@ -66,7 +66,7 @@ export const Footer: React.FC = () => {
             <button
               type="button"
               onClick={() => setPricingModal('implant')}
-              className="px-4 py-2 rounded-full border border-[#00aecd]/50 text-[#00aecd] text-[11px] font-bold uppercase tracking-wide hover:bg-[#00aecd] hover:text-white transition-colors"
+              className="px-4 py-2 rounded-full border border-[#006c28]/50 text-[#006c28] text-[11px] font-bold uppercase tracking-wide hover:bg-[#006c28] hover:text-white transition-colors"
             >
               Our Implant Pricing
             </button>
@@ -91,7 +91,7 @@ export const Footer: React.FC = () => {
                 href="#stay-connected"
                 onClick={(e) => e.preventDefault()}
                 aria-label={`Simran Hospital on ${label}`}
-                className="w-8 h-8 rounded-full bg-[#f1f1f1] text-[#373435] hover:bg-[#00aecd] hover:text-white flex items-center justify-center transition-colors"
+                className="w-8 h-8 rounded-full bg-[#f1f1f1] text-[#004448] hover:bg-[#006c28] hover:text-white flex items-center justify-center transition-colors"
               >
                 <Icon className="w-3.5 h-3.5" />
               </a>
@@ -101,7 +101,7 @@ export const Footer: React.FC = () => {
 
         {/* Col 2: Centres */}
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-widest text-[#373435] mb-4">
+          <h3 className="text-xs font-bold uppercase tracking-widest text-[#004448] mb-4">
             Centres
           </h3>
           <ul className="space-y-2.5 text-sm text-[#666666]">
@@ -118,7 +118,7 @@ export const Footer: React.FC = () => {
               <li key={item.slug}>
                 <Link
                   to={`/centres-of-excellence/${item.slug}`}
-                  className="hover:text-[#00aecd] hover:underline underline-offset-4 transition-colors"
+                  className="hover:text-[#006c28] hover:underline underline-offset-4 transition-colors"
                 >
                   {item.label}
                 </Link>
@@ -129,42 +129,42 @@ export const Footer: React.FC = () => {
 
         {/* Col 3: Patient Care */}
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-widest text-[#373435] mb-4">
+          <h3 className="text-xs font-bold uppercase tracking-widest text-[#004448] mb-4">
             Patient Care
           </h3>
           <ul className="space-y-2.5 text-sm text-[#666666]">
             <li>
-              <Link to="/book-an-appointment" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+              <Link to="/book-an-appointment" className="hover:text-[#006c28] hover:underline underline-offset-4">
                 Book an Appointment
               </Link>
             </li>
             <li>
-              <Link to="/find-a-doctor" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+              <Link to="/find-a-doctor" className="hover:text-[#006c28] hover:underline underline-offset-4">
                 Find a Specialist Doctor
               </Link>
             </li>
             <li>
-              <Link to="/health-lab-packages" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+              <Link to="/health-lab-packages" className="hover:text-[#006c28] hover:underline underline-offset-4">
                 Health &amp; Lab Packages
               </Link>
             </li>
             <li>
-              <Link to="/overview" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+              <Link to="/overview" className="hover:text-[#006c28] hover:underline underline-offset-4">
                 About Simran Hospital
               </Link>
             </li>
             <li>
-              <Link to="/news-and-media" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+              <Link to="/news-and-media" className="hover:text-[#006c28] hover:underline underline-offset-4">
                 News, Blogs &amp; Testimonials
               </Link>
             </li>
             <li>
-              <Link to="/paramedics" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+              <Link to="/paramedics" className="hover:text-[#006c28] hover:underline underline-offset-4">
                 Paramedics &amp; Academics
               </Link>
             </li>
             <li>
-              <Link to="/careers" className="hover:text-[#00aecd] hover:underline underline-offset-4">
+              <Link to="/careers" className="hover:text-[#006c28] hover:underline underline-offset-4">
                 Careers
               </Link>
             </li>
@@ -173,14 +173,14 @@ export const Footer: React.FC = () => {
 
         {/* Col 4: Contact & Accreditation */}
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-widest text-[#373435] mb-4">
+          <h3 className="text-xs font-bold uppercase tracking-widest text-[#004448] mb-4">
             Contact &amp; Accreditation
           </h3>
           <div className="space-y-3 text-sm text-[#666666]">
             <p className="flex items-start gap-2.5">
-              <MapPin className="w-4 h-4 text-[#00aecd] shrink-0 mt-1" />
+              <MapPin className="w-4 h-4 text-[#006c28] shrink-0 mt-1" />
               <span>
-                <strong className="text-[#373435]">Simran Hospital</strong>
+                <strong className="text-[#004448]">Simran Hospital</strong>
                 <br />
                 Plot 14, Healthcare Sector Avenue,
                 <br />
@@ -189,25 +189,25 @@ export const Footer: React.FC = () => {
             </p>
             <p className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-[#f1624b] shrink-0" />
-              <a href="tel:+919800000000" className="hover:text-[#00aecd] font-semibold">
+              <a href="tel:+919800000000" className="hover:text-[#006c28] font-semibold">
                 +91 98000 00000
               </a>
             </p>
             <p className="flex items-center gap-2.5">
-              <Mail className="w-4 h-4 text-[#00aecd] shrink-0" />
-              <a href="mailto:info@simranhospital.com" className="hover:text-[#00aecd]">
+              <Mail className="w-4 h-4 text-[#006c28] shrink-0" />
+              <a href="mailto:info@simranhospital.com" className="hover:text-[#006c28]">
                 info@simranhospital.com
               </a>
             </p>
           </div>
 
           <div className="mt-5 p-4 rounded-2xl bg-[#f1f1f1]/70 border border-black/6 flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#00aecd] text-white flex items-center justify-center shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#006c28] text-white flex items-center justify-center shrink-0">
               <Award className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-xs font-bold text-[#373435] flex items-center gap-1">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#00aecd]" />
+              <p className="text-xs font-bold text-[#004448] flex items-center gap-1">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#006c28]" />
                 Quality &amp; Safety
               </p>
               <p className="text-[11px] text-[#666666]">
@@ -219,14 +219,14 @@ export const Footer: React.FC = () => {
       </div>
 
       {/* Bottom Legal Bar */}
-      <div className="bg-[#373435] text-white/80 py-4 text-xs">
+      <div className="bg-[#004448] text-white/80 py-4 text-xs">
         <div className="max-w-[1240px] mx-auto px-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
           <span>2026 &copy; Simran Hospital</span>
           <span className="text-white/30">|</span>
           <button
             type="button"
             onClick={() => setLegalModal('privacy')}
-            className="hover:text-[#31bcd6] transition-colors"
+            className="hover:text-[#40a404] transition-colors"
           >
             Privacy Policy
           </button>
@@ -234,7 +234,7 @@ export const Footer: React.FC = () => {
           <button
             type="button"
             onClick={() => setLegalModal('biomedical')}
-            className="hover:text-[#31bcd6] transition-colors"
+            className="hover:text-[#40a404] transition-colors"
           >
             Bio Medical Waste Management
           </button>
@@ -242,7 +242,7 @@ export const Footer: React.FC = () => {
           <button
             type="button"
             onClick={() => setLegalModal('sitemap')}
-            className="hover:text-[#31bcd6] transition-colors"
+            className="hover:text-[#40a404] transition-colors"
           >
             Sitemap
           </button>
@@ -267,7 +267,7 @@ export const Footer: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden"
             >
-              <div className="bg-[#00aecd] text-white px-5 py-4 flex items-center justify-between">
+              <div className="bg-[#006c28] text-white px-5 py-4 flex items-center justify-between">
                 <h4 className="font-bold text-sm sm:text-base">
                   {pricingModal === 'implant'
                     ? 'Orthopaedic Implant Pricing'
@@ -287,7 +287,7 @@ export const Footer: React.FC = () => {
                 </p>
                 {pricingModal === 'implant' ? (
                   <table className="w-full text-xs border border-black/8 rounded-xl overflow-hidden">
-                    <thead className="bg-[#f1f1f1] text-[#373435]">
+                    <thead className="bg-[#f1f1f1] text-[#004448]">
                       <tr>
                         <th className="p-3 text-left">Implant Category</th>
                         <th className="p-3 text-right">Indicative Price</th>
@@ -310,7 +310,7 @@ export const Footer: React.FC = () => {
                   </table>
                 ) : (
                   <table className="w-full text-xs border border-black/8 rounded-xl overflow-hidden">
-                    <thead className="bg-[#f1f1f1] text-[#373435]">
+                    <thead className="bg-[#f1f1f1] text-[#004448]">
                       <tr>
                         <th className="p-3 text-left">Coronary Stent Type</th>
                         <th className="p-3 text-right">Ceiling Rate (Incl. GST)</th>
@@ -336,7 +336,7 @@ export const Footer: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setPricingModal(null)}
-                    className="px-5 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                    className="px-5 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                   >
                     Close
                   </button>
@@ -365,7 +365,7 @@ export const Footer: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden"
             >
-              <div className="bg-[#373435] text-white px-5 py-4 flex items-center justify-between">
+              <div className="bg-[#004448] text-white px-5 py-4 flex items-center justify-between">
                 <h4 className="font-bold text-sm sm:text-base">
                   {legalModal === 'privacy' && 'Privacy Policy — Simran Hospital'}
                   {legalModal === 'biomedical' && 'Bio Medical Waste Management'}
@@ -408,7 +408,7 @@ export const Footer: React.FC = () => {
                         key={l.to}
                         to={l.to}
                         onClick={() => setLegalModal(null)}
-                        className="text-[#00aecd] hover:underline"
+                        className="text-[#006c28] hover:underline"
                       >
                         {l.label}
                       </Link>

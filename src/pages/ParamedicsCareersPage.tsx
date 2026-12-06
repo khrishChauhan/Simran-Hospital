@@ -6,13 +6,13 @@ import { Reveal, SMOOTH_EASE, StaggerGroup, StaggerItem } from '../components/Mo
 export const ParamedicsPage: React.FC = () => {
   return (
     <div className="bg-[#f8fafb] min-h-screen pb-20">
-      <section className="bg-gradient-to-b from-[#f0f9fb] to-[#f8fafb] border-b border-black/5 py-12">
+      <section className="bg-gradient-to-b from-[#f4faf5] to-[#f8fafb] border-b border-black/5 py-12">
         <div className="max-w-[1240px] mx-auto px-4">
           <Reveal>
-            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#00aecd] mb-2">
+            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#006c28] mb-2">
               Simran Institute of Allied Health &amp; Academics
             </span>
-            <h1 className="text-3xl sm:text-4xl font-bold text-[#373435]">
+            <h1 className="text-3xl sm:text-4xl font-bold text-[#004448]">
               Paramedics &amp; Clinical Training
             </h1>
             <p className="text-sm text-[#666666] mt-2 max-w-2xl">
@@ -43,13 +43,13 @@ export const ParamedicsPage: React.FC = () => {
           ].map((prog) => (
             <StaggerItem key={prog.title}>
               <div className="h-full bg-white rounded-3xl p-6 shadow-2xs border border-black/6 space-y-3">
-                <div className="w-11 h-11 rounded-2xl bg-[#00aecd]/12 text-[#00aecd] flex items-center justify-center">
+                <div className="w-11 h-11 rounded-2xl bg-[#006c28]/12 text-[#006c28] flex items-center justify-center">
                   <GraduationCap className="w-6 h-6" />
                 </div>
                 <span className="inline-block px-3 py-0.5 rounded-full bg-[#f8fafb] border border-black/5 text-[11px] font-bold text-[#f1624b]">
                   {prog.duration}
                 </span>
-                <h2 className="text-base font-bold text-[#373435]">{prog.title}</h2>
+                <h2 className="text-base font-bold text-[#004448]">{prog.title}</h2>
                 <p className="text-xs text-[#666666] leading-relaxed">{prog.desc}</p>
               </div>
             </StaggerItem>
@@ -95,13 +95,13 @@ export const CareersPage: React.FC = () => {
 
   return (
     <div className="bg-[#f8fafb] min-h-screen pb-20">
-      <section className="bg-gradient-to-b from-[#f0f9fb] to-[#f8fafb] border-b border-black/5 py-12">
+      <section className="bg-gradient-to-b from-[#f4faf5] to-[#f8fafb] border-b border-black/5 py-12">
         <div className="max-w-[1000px] mx-auto px-4">
           <Reveal>
-            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#00aecd] mb-2">
+            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#006c28] mb-2">
               Work With Us
             </span>
-            <h1 className="text-3xl sm:text-4xl font-bold text-[#373435]">
+            <h1 className="text-3xl sm:text-4xl font-bold text-[#004448]">
               Careers at Simran Hospital
             </h1>
             <p className="text-sm text-[#666666] mt-2 max-w-2xl">
@@ -114,11 +114,11 @@ export const CareersPage: React.FC = () => {
       <div className="max-w-[1000px] mx-auto px-4 mt-8 space-y-5">
         <Reveal>
           <div className="bg-white rounded-3xl p-6 shadow-2xs border border-black/6 flex items-center gap-4">
-            <div className="w-12 h-12 rounded-2xl bg-[#00aecd]/12 text-[#00aecd] flex items-center justify-center shrink-0">
+            <div className="w-12 h-12 rounded-2xl bg-[#006c28]/12 text-[#006c28] flex items-center justify-center shrink-0">
               <HeartHandshake className="w-6 h-6" />
             </div>
             <div>
-              <h2 className="text-base font-bold text-[#373435]">Current Openings</h2>
+              <h2 className="text-base font-bold text-[#004448]">Current Openings</h2>
               <p className="text-xs text-[#666666]">
                 Apply online or email your CV directly to <strong>careers@simranhospital.com</strong>
               </p>
@@ -131,11 +131,11 @@ export const CareersPage: React.FC = () => {
             <StaggerItem key={role.id}>
               <div className="bg-white rounded-2xl p-5 shadow-2xs border border-black/6 flex flex-wrap items-center justify-between gap-4">
                 <div>
-                  <span className="text-[11px] font-bold uppercase text-[#00aecd] flex items-center gap-1">
+                  <span className="text-[11px] font-bold uppercase text-[#006c28] flex items-center gap-1">
                     <Briefcase className="w-3.5 h-3.5" />
                     {role.dept}
                   </span>
-                  <h3 className="text-base font-bold text-[#373435] mt-1">{role.title}</h3>
+                  <h3 className="text-base font-bold text-[#004448] mt-1">{role.title}</h3>
                   <p className="text-xs text-[#868686] mt-0.5">{role.type}</p>
                 </div>
                 <button
@@ -144,7 +144,7 @@ export const CareersPage: React.FC = () => {
                     setApplyRole(role.title);
                     setSubmitted(false);
                   }}
-                  className="px-5 py-2.5 rounded-full bg-[#00aecd] hover:bg-[#0197b3] text-white text-xs font-bold uppercase transition-colors"
+                  className="px-5 py-2.5 rounded-full bg-[#006c28] hover:bg-[#004448] text-white text-xs font-bold uppercase transition-colors"
                 >
                   Apply Now
                 </button>
@@ -171,7 +171,7 @@ export const CareersPage: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="bg-white rounded-3xl max-w-md w-full shadow-2xl overflow-hidden"
             >
-              <div className="bg-[#00aecd] text-white px-5 py-4 flex items-center justify-between">
+              <div className="bg-[#006c28] text-white px-5 py-4 flex items-center justify-between">
                 <h3 className="text-sm font-bold truncate pr-2">Apply: {applyRole}</h3>
                 <button
                   type="button"
@@ -183,15 +183,15 @@ export const CareersPage: React.FC = () => {
               </div>
               {submitted ? (
                 <div className="p-6 text-center space-y-3">
-                  <CheckCircle2 className="w-11 h-11 text-[#00aecd] mx-auto" />
-                  <p className="text-base font-bold text-[#373435]">Application Submitted</p>
+                  <CheckCircle2 className="w-11 h-11 text-[#006c28] mx-auto" />
+                  <p className="text-base font-bold text-[#004448]">Application Submitted</p>
                   <p className="text-xs text-[#666666]">
                     Thank you, {applicantName}. Our HR team will contact you on {applicantPhone}.
                   </p>
                   <button
                     type="button"
                     onClick={() => setApplyRole(null)}
-                    className="px-6 py-2 rounded-full bg-[#00aecd] text-white text-xs font-bold"
+                    className="px-6 py-2 rounded-full bg-[#006c28] text-white text-xs font-bold"
                   >
                     Close
                   </button>
@@ -205,7 +205,7 @@ export const CareersPage: React.FC = () => {
                   className="p-6 space-y-4"
                 >
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Candidate Full Name *
                     </label>
                     <input
@@ -213,11 +213,11 @@ export const CareersPage: React.FC = () => {
                       required
                       value={applicantName}
                       onChange={(e) => setApplicantName(e.target.value)}
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Mobile Number *
                     </label>
                     <input
@@ -225,12 +225,12 @@ export const CareersPage: React.FC = () => {
                       required
                       value={applicantPhone}
                       onChange={(e) => setApplicantPhone(e.target.value)}
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     />
                   </div>
                   <button
                     type="submit"
-                    className="w-full py-3 rounded-full bg-[#00aecd] text-white text-xs font-bold uppercase"
+                    className="w-full py-3 rounded-full bg-[#006c28] text-white text-xs font-bold uppercase"
                   >
                     Submit Application
                   </button>

@@ -35,13 +35,13 @@ export const ContactPage: React.FC = () => {
 
   return (
     <div className="bg-[#f8fafb] min-h-screen pb-20">
-      <section className="bg-gradient-to-b from-[#f0f9fb] to-[#f8fafb] border-b border-black/5 py-12">
+      <section className="bg-gradient-to-b from-[#f4faf5] to-[#f8fafb] border-b border-black/5 py-12">
         <div className="max-w-[1240px] mx-auto px-4">
           <Reveal>
-            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#00aecd] mb-2">
+            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#006c28] mb-2">
               24x7 Patient Support
             </span>
-            <h1 className="text-3xl sm:text-4xl font-bold text-[#373435]">
+            <h1 className="text-3xl sm:text-4xl font-bold text-[#004448]">
               Contact Simran Hospital
             </h1>
             <p className="text-sm text-[#666666] mt-2 max-w-2xl">
@@ -68,8 +68,8 @@ export const ContactPage: React.FC = () => {
                 }}
                 className={`py-4 px-2 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 border-b-2 transition-colors ${
                   activeTab === id
-                    ? 'border-[#00aecd] text-[#00aecd] bg-white'
-                    : 'border-transparent text-[#666666] hover:text-[#373435]'
+                    ? 'border-[#006c28] text-[#006c28] bg-white'
+                    : 'border-transparent text-[#666666] hover:text-[#004448]'
                 }`}
               >
                 <Icon className="w-4 h-4 shrink-0" />
@@ -81,8 +81,8 @@ export const ContactPage: React.FC = () => {
           <div className="p-6 sm:p-8">
             {submittedRef ? (
               <div className="text-center py-8 space-y-3">
-                <CheckCircle2 className="w-12 h-12 text-[#00aecd] mx-auto" />
-                <h2 className="text-xl font-bold text-[#373435]">
+                <CheckCircle2 className="w-12 h-12 text-[#006c28] mx-auto" />
+                <h2 className="text-xl font-bold text-[#004448]">
                   Thank You! Ticket {submittedRef} Received
                 </h2>
                 <p className="text-sm text-[#666666] max-w-md mx-auto">
@@ -100,14 +100,14 @@ export const ContactPage: React.FC = () => {
                     setSubmittedRef(null);
                     setMessage('');
                   }}
-                  className="px-6 py-2.5 rounded-full bg-[#00aecd] text-white text-xs font-bold uppercase"
+                  className="px-6 py-2.5 rounded-full bg-[#006c28] text-white text-xs font-bold uppercase"
                 >
                   Submit Another Message
                 </button>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
-                <h2 className="text-lg font-bold text-[#373435]">
+                <h2 className="text-lg font-bold text-[#004448]">
                   {activeTab === 'general' && 'Send Us a Message'}
                   {activeTab === 'expert' && 'Ask a Simran Specialist'}
                   {activeTab === 'feedback' && 'Share Your Hospital Experience'}
@@ -115,7 +115,7 @@ export const ContactPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Full Name *
                     </label>
                     <input
@@ -124,11 +124,11 @@ export const ContactPage: React.FC = () => {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="Your name"
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Phone Number *
                     </label>
                     <input
@@ -137,14 +137,14 @@ export const ContactPage: React.FC = () => {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+91 98XXX XXXXX"
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Email Address
                     </label>
                     <input
@@ -152,17 +152,17 @@ export const ContactPage: React.FC = () => {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@example.com"
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-[#373435] mb-1">
+                    <label className="block text-xs font-bold text-[#004448] mb-1">
                       Department
                     </label>
                     <select
                       value={department}
                       onChange={(e) => setDepartment(e.target.value)}
-                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                      className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                     >
                       {SPECIALTIES.map((s) => (
                         <option key={s.id} value={s.title}>
@@ -174,7 +174,7 @@ export const ContactPage: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-[#373435] mb-1">
+                  <label className="block text-xs font-bold text-[#004448] mb-1">
                     {activeTab === 'feedback'
                       ? 'Your Feedback / Suggestions *'
                       : activeTab === 'expert'
@@ -187,13 +187,13 @@ export const ContactPage: React.FC = () => {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="Write your message here..."
-                    className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#00aecd]"
+                    className="w-full border border-black/10 rounded-xl px-3.5 py-2.5 text-sm bg-[#f8fafb] focus:outline-none focus:border-[#006c28]"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="px-7 py-3 rounded-full bg-[#00aecd] hover:bg-[#0197b3] text-white text-xs font-bold uppercase tracking-wide transition-colors"
+                  className="px-7 py-3 rounded-full bg-[#006c28] hover:bg-[#004448] text-white text-xs font-bold uppercase tracking-wide transition-colors"
                 >
                   Submit {activeTab === 'feedback' ? 'Feedback' : 'Inquiry'}
                 </button>
@@ -204,12 +204,12 @@ export const ContactPage: React.FC = () => {
 
         <Reveal delay={0.1} id="location" className="lg:col-span-5 space-y-5">
           <div className="bg-white rounded-3xl p-6 shadow-2xs border border-black/6 space-y-4">
-            <h3 className="text-lg font-bold text-[#373435]">Hospital Address &amp; Helplines</h3>
+            <h3 className="text-lg font-bold text-[#004448]">Hospital Address &amp; Helplines</h3>
             <div className="space-y-3 text-sm text-[#555555]">
               <p className="flex items-start gap-2.5">
-                <MapPin className="w-5 h-5 text-[#00aecd] shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#006c28] shrink-0 mt-0.5" />
                 <span>
-                  <strong className="text-[#373435]">Simran Hospital Main Campus</strong>
+                  <strong className="text-[#004448]">Simran Hospital Main Campus</strong>
                   <br />
                   Plot 14, Healthcare Sector Avenue, Simran City — 110001
                 </span>
@@ -221,7 +221,7 @@ export const ContactPage: React.FC = () => {
                 </span>
               </p>
               <p className="flex items-center gap-2.5">
-                <Mail className="w-5 h-5 text-[#00aecd] shrink-0" />
+                <Mail className="w-5 h-5 text-[#006c28] shrink-0" />
                 <span>
                   <strong>Email:</strong> info@simranhospital.com
                 </span>
@@ -231,12 +231,12 @@ export const ContactPage: React.FC = () => {
 
           <div className="bg-white rounded-3xl overflow-hidden shadow-2xs border border-black/6">
             <img
-              src="/images/hospital-exterior.jpg"
+              src="/images/hero-2.jpg"
               alt="Simran Hospital Campus Map View"
               className="h-44 w-full object-cover"
             />
             <div className="p-5">
-              <p className="text-xs font-bold uppercase text-[#00aecd]">Visitor Directions</p>
+              <p className="text-xs font-bold uppercase text-[#006c28]">Visitor Directions</p>
               <p className="text-xs text-[#666666] mt-1 leading-relaxed">
                 Accessible via Healthcare Sector Avenue with dedicated basement valet parking, wheelchair-friendly entry ramps, and 24x7 Emergency Ambulance Bay.
               </p>
